@@ -5,58 +5,46 @@
  "feed_url": "https://bbnss.github.io/parallax/feed.json",
  "description": "Same event, different vantage points. Geopolitical news compared across Western, Eastern, Middle Eastern and Russian outlets.",
  "language": "en",
- "_generated_at": "2026-11-30T03:49:24Z",
+ "_generated_at": "2026-12-01T03:55:23Z",
  "items": [
   {
-   "id": "2026-11-30-israel-authorises-pilot-deployment-of-gaza-stabilisation-for",
-   "url": "https://bbnss.github.io/parallax/#/s/2026-11-30-israel-authorises-pilot-deployment-of-gaza-stabilisation-for",
-   "title": "Israel authorizes a pilot deployment of an international stabilization force into Gaza to disarm Hamas.",
-   "content_text": "On November 30, 2026, the Israeli security cabinet authorized a pilot deployment of an International Stabilization Force (ISF) to disarm Hamas as part of a U.S.-brokered ceasefire. Western outlets focus on the procedural mechanics of the mandate and its role as a prerequisite for reconstruction. Conversely, Middle Eastern outlets emphasize the force's role in civil governance and humanitarian aid, while specifically highlighting the diplomatic role of Donald Trump in the negotiations.",
-   "summary": "On November 30, 2026, the Israeli security cabinet authorized a pilot deployment of an International Stabilization Force (ISF) to disarm Hamas as part of a U.S.-brokered ceasefire. Western outlets focus on the procedural mechanics of the mandate and its role as a prerequisite for reconstruction. Conversely, Middle Eastern outlets emphasize the force's role in civil governance and humanitarian aid, while specifically highlighting the diplomatic role of Donald Trump in the negotiations.",
-   "date_published": "2026-11-30T02:56:53+00:00",
+   "id": "2026-12-01-houthis-claim-responsibility-for-attack-on-gas-facility-in-s",
+   "url": "https://bbnss.github.io/parallax/#/s/2026-12-01-houthis-claim-responsibility-for-attack-on-gas-facility-in-s",
+   "title": "Houthi drone attack causes fire at a gas facility in Saudi Arabia's Khamis Mushait.",
+   "content_text": "On December 1, 2026, a Houthi drone strike hit a private gas facility in Khamis Mushait, Saudi Arabia, causing a fire at the distribution site. While all sources confirm the location and the actors involved, coverage differs regarding the scale of the impact. Middle Eastern outlets emphasize the \"limited\" nature of the damage and lack of injuries based on official statements, whereas other reports focus on the broader implications of the fire.",
+   "summary": "On December 1, 2026, a Houthi drone strike hit a private gas facility in Khamis Mushait, Saudi Arabia, causing a fire at the distribution site. While all sources confirm the location and the actors involved, coverage differs regarding the scale of the impact. Middle Eastern outlets emphasize the \"limited\" nature of the damage and lack of injuries based on official statements, whereas other reports focus on the broader implications of the fire.",
+   "date_published": "2026-12-01T03:04:18+00:00",
    "tags": [
     "middle_east",
-    "western",
+    "russia",
     "tier-C"
    ],
    "_parallax": {
-    "cluster_id": 4528,
-    "event_date": "2026-11-30",
+    "cluster_id": 4545,
+    "event_date": "2026-12-01",
     "tier": "C",
     "tier_label": "Partial coverage",
     "regions": [
      "middle_east",
-     "western"
+     "russia"
     ],
-    "article_count": 4,
-    "source_count": 4,
+    "article_count": 3,
+    "source_count": 2,
     "sources": [
-     {
-      "name": "France 24",
-      "region": "western",
-      "country": "FR",
-      "url": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians"
-     },
-     {
-      "name": "ANSA Mondo",
-      "region": "western",
-      "country": "IT",
-      "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/29/axios-israele-autorizza-il-dispiegamento-della-forza-di-stabilizzazione-a-gaza_4cf4ab71-43ed-44bd-8024-2b9b5847bf11.html"
-     },
-     {
-      "name": "Al Jazeera",
-      "region": "middle_east",
-      "country": "QA",
-      "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss"
-     },
      {
       "name": "Middle East Eye",
       "region": "middle_east",
       "country": "UK",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-approves-deployment-experimental-force-disarm-hamas-gaza"
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-claim-responsibility-attack-gas-facility-saudi-arabia"
+     },
+     {
+      "name": "TASS",
+      "region": "russia",
+      "country": "RU",
+      "url": "https://tass.com/world/2227195"
      }
     ],
-    "full_analysis_url": "https://bbnss.github.io/parallax/archive/full/4528.json",
+    "full_analysis_url": "https://bbnss.github.io/parallax/archive/full/4545.json",
     "languages": [
      "en",
      "it",
@@ -67,116 +55,203 @@
    }
   },
   {
-   "id": "2026-11-30-trump-commenta-le-elezioni-in-spagna-una-grande-notizia",
-   "url": "https://bbnss.github.io/parallax/#/s/2026-11-30-trump-commenta-le-elezioni-in-spagna-una-grande-notizia",
-   "title": "Donald Trump comments on the defeat of Spanish Prime Minister Pedro Sánchez in elections.",
-   "content_text": "Donald Trump publicly characterized the electoral defeat of Spanish Prime Minister Pedro Sánchez as \"great news.\" Western outlets frame the event as a personal and diplomatic victory for the U.S. over a specific European adversary, focusing on bilateral tensions regarding trade and defense. Conversely, Middle Eastern sources frame the result as a broader ideological victory for conservative movements, linking the U.S. reaction to a wider regional alignment involving Israel.",
-   "summary": "Donald Trump publicly characterized the electoral defeat of Spanish Prime Minister Pedro Sánchez as \"great news.\" Western outlets frame the event as a personal and diplomatic victory for the U.S. over a specific European adversary, focusing on bilateral tensions regarding trade and defense. Conversely, Middle Eastern sources frame the result as a broader ideological victory for conservative movements, linking the U.S. reaction to a wider regional alignment involving Israel.",
-   "date_published": "2026-11-30T02:55:18+00:00",
-   "tags": [
-    "middle_east",
-    "western",
-    "tier-C"
-   ],
-   "_parallax": {
-    "cluster_id": 4526,
-    "event_date": "2026-11-30",
-    "tier": "C",
-    "tier_label": "Partial coverage",
-    "regions": [
-     "middle_east",
-     "western"
-    ],
-    "article_count": 4,
-    "source_count": 4,
-    "sources": [
-     {
-      "name": "ANSA Mondo",
-      "region": "western",
-      "country": "IT",
-      "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/11/29/trump-commenta-le-elezioni-in-spagna-una-grande-notizia_62540c94-7f09-4bd2-9286-229ba30293a9.html"
-     },
-     {
-      "name": "Al Jazeera",
-      "region": "middle_east",
-      "country": "QA",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss"
-     },
-     {
-      "name": "Middle East Eye",
-      "region": "middle_east",
-      "country": "UK",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-israel-celebrate-spains-right-wing-conservative-win-general-elections"
-     },
-     {
-      "name": "El Pais English",
-      "region": "western",
-      "country": "ES",
-      "url": "https://english.elpais.com/usa/2026-11-29/trump-on-pedro-sanchezs-election-defeat-he-did-a-terrible-job-he-deserves-to-lose-thats-great-news.html"
-     }
-    ],
-    "full_analysis_url": "https://bbnss.github.io/parallax/archive/full/4526.json",
-    "languages": [
-     "en",
-     "it",
-     "es",
-     "de",
-     "fr"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-30-spacex-attacca-il-wp-la-storia-che-l-iran-ha-usato-starlink",
-   "url": "https://bbnss.github.io/parallax/#/s/2026-11-30-spacex-attacca-il-wp-la-storia-che-l-iran-ha-usato-starlink",
-   "title": "SpaceX denies Washington Post report claiming Iran used Starlink to attack United States forces",
-   "content_text": "SpaceX issued a forceful denial following a *Washington Post* report alleging that Iranian forces used the Starlink satellite network to strike U.S. forces. While both regions reported on the dispute, Western outlets focused on the technical integrity of the network and the company's demand for a retraction. In contrast, Middle Eastern outlets emphasized the lack of evidence from the Pentagon, framing the original report as a deliberate attempt to mislead the public.",
-   "summary": "SpaceX issued a forceful denial following a *Washington Post* report alleging that Iranian forces used the Starlink satellite network to strike U.S. forces. While both regions reported on the dispute, Western outlets focused on the technical integrity of the network and the company's demand for a retraction. In contrast, Middle Eastern outlets emphasized the lack of evidence from the Pentagon, framing the original report as a deliberate attempt to mislead the public.",
-   "date_published": "2026-11-30T02:53:50+00:00",
+   "id": "2026-12-01-lebanon-arrests-syrian-ex-general-wanted-in-connection-with",
+   "url": "https://bbnss.github.io/parallax/#/s/2026-12-01-lebanon-arrests-syrian-ex-general-wanted-in-connection-with",
+   "title": "Lebanon arrests a former Syrian military official wanted in connection with chemical weapons attacks.",
+   "content_text": "Lebanese authorities arrested Bassam al-Hassan, a former Syrian military official and suspect in the 2013 sarin gas attacks, following an Interpol warrant from France. While both Western and Russian outlets confirm the arrest and his role in chemical weapons investigations, their framing differs significantly. Western media emphasizes human rights, \"crimes against humanity,\" and the plight of missing Western journalists, whereas Russian reports focus on the clinical legal procedures and the technicalities of the international judicial investigation.",
+   "summary": "Lebanese authorities arrested Bassam al-Hassan, a former Syrian military official and suspect in the 2013 sarin gas attacks, following an Interpol warrant from France. While both Western and Russian outlets confirm the arrest and his role in chemical weapons investigations, their framing differs significantly. Western media emphasizes human rights, \"crimes against humanity,\" and the plight of missing Western journalists, whereas Russian reports focus on the clinical legal procedures and the technicalities of the international judicial investigation.",
+   "date_published": "2026-12-01T03:02:46+00:00",
    "tags": [
     "eastern",
-    "middle_east",
+    "russia",
     "western",
     "tier-B"
    ],
    "_parallax": {
-    "cluster_id": 4522,
-    "event_date": "2026-11-30",
+    "cluster_id": 4543,
+    "event_date": "2026-12-01",
     "tier": "B",
     "tier_label": "Cross-bloc coverage",
     "regions": [
      "eastern",
-     "middle_east",
+     "russia",
      "western"
     ],
-    "article_count": 5,
+    "article_count": 4,
     "source_count": 4,
     "sources": [
      {
-      "name": "ANSA Mondo",
+      "name": "BBC World",
       "region": "western",
-      "country": "IT",
-      "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/29/spacex-attacca-il-wp-la-storia-che-liran-ha-usato-starlink-e-falsa_021c569c-b719-4f64-bc46-4135f994c75e.html"
+      "country": "UK",
+      "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "NPR World",
+      "region": "western",
+      "country": "US",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice"
      },
      {
       "name": "Channel News Asia",
       "region": "eastern",
       "country": "SG",
-      "url": "https://www.channelnewsasia.com/world/spacex-says-washington-post-reporting-iran-used-starlink-attack-us-forces-patently-false-6591071"
+      "url": "https://www.channelnewsasia.com/world/assad-al-hassan-syria-lebanon-chemical-attack-6593861"
+     },
+     {
+      "name": "TASS",
+      "region": "russia",
+      "country": "RU",
+      "url": "https://tass.com/world/2227123"
+     }
+    ],
+    "full_analysis_url": "https://bbnss.github.io/parallax/archive/full/4543.json",
+    "languages": [
+     "en",
+     "it",
+     "es",
+     "de",
+     "fr"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-01-north-korea-s-kim-jong-un-heads-to-china-for-state-visit",
+   "url": "https://bbnss.github.io/parallax/#/s/2026-12-01-north-korea-s-kim-jong-un-heads-to-china-for-state-visit",
+   "title": "North Korean Leader Kim Jong Un Travels to China for a State Visit with Xi Jinping",
+   "content_text": "North Korean leader Kim Jong Un traveled to China on December 1, 2026, for a state visit with President Xi Jinping. While all sources confirm the logistics of the train journey and the official invitation, coverage diverges on the visit's primary implications. Western outlets frame the meeting as a strategic move regarding nuclear security and U.S. relations, whereas Eastern and Russian sources emphasize the strengthening of bilateral ties and the ceremonial significance of the milestone.",
+   "summary": "North Korean leader Kim Jong Un traveled to China on December 1, 2026, for a state visit with President Xi Jinping. While all sources confirm the logistics of the train journey and the official invitation, coverage diverges on the visit's primary implications. Western outlets frame the meeting as a strategic move regarding nuclear security and U.S. relations, whereas Eastern and Russian sources emphasize the strengthening of bilateral ties and the ceremonial significance of the milestone.",
+   "date_published": "2026-12-01T03:00:53+00:00",
+   "tags": [
+    "eastern",
+    "russia",
+    "western",
+    "tier-A"
+   ],
+   "_parallax": {
+    "cluster_id": 4539,
+    "event_date": "2026-12-01",
+    "tier": "A",
+    "tier_label": "Confirmed globally",
+    "regions": [
+     "eastern",
+     "russia",
+     "western"
+    ],
+    "article_count": 9,
+    "source_count": 7,
+    "sources": [
+     {
+      "name": "BBC World",
+      "region": "western",
+      "country": "UK",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "DW News",
+      "region": "western",
+      "country": "DE",
+      "url": "https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-world-4025-xml-mrss"
+     },
+     {
+      "name": "NPR World",
+      "region": "western",
+      "country": "US",
+      "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit"
+     },
+     {
+      "name": "CGTN",
+      "region": "eastern",
+      "country": "CN",
+      "url": "https://news.cgtn.com/news/2026-11-30/DPRK-top-leader-to-pay-state-visit-to-China-1Sua6iVsrg4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
+     },
+     {
+      "name": "Times of India",
+      "region": "eastern",
+      "country": "IN",
+      "url": "https://timesofindia.indiatimes.com/world/rest-of-world/kim-jong-un-leaves-for-china-on-private-train-set-for-talks-with-xi-jinping/articleshow/136310868.cms"
+     },
+     {
+      "name": "RT",
+      "region": "russia",
+      "country": "RU",
+      "url": "https://rt-english.com/news/649510-north-korea-kim-china/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+     },
+     {
+      "name": "Euronews",
+      "region": "western",
+      "country": "EU",
+      "url": "https://www.euronews.com/2026/11/30/north-korean-leader-kim-jong-un-to-visit-china-on-state-visit"
+     }
+    ],
+    "full_analysis_url": "https://bbnss.github.io/parallax/archive/full/4539.json",
+    "languages": [
+     "en",
+     "it",
+     "es",
+     "de",
+     "fr"
+    ]
+   }
+  },
+  {
+   "id": "2026-11-30-estonia-closing-the-russian-border-fair-or-folly",
+   "url": "https://bbnss.github.io/parallax/#/s/2026-11-30-estonia-closing-the-russian-border-fair-or-folly",
+   "title": "Estonia implements a closure of its border crossings with Russia amid rising regional tensions.",
+   "content_text": "Estonia closed its road and pedestrian border crossings with Russia at Narva-1, Luhamaa, and Koidula on December 1, 2026, for at least six months. Western outlets frame the move as a necessary security response to specific acts of sabotage and arson, while also highlighting the logistical hardships faced by local residents. Conversely, Russian outlets emphasize the Kremlin's warnings of public suffering, framing the decision as a unilateral act of isolation that targets the common people.",
+   "summary": "Estonia closed its road and pedestrian border crossings with Russia at Narva-1, Luhamaa, and Koidula on December 1, 2026, for at least six months. Western outlets frame the move as a necessary security response to specific acts of sabotage and arson, while also highlighting the logistical hardships faced by local residents. Conversely, Russian outlets emphasize the Kremlin's warnings of public suffering, framing the decision as a unilateral act of isolation that targets the common people.",
+   "date_published": "2026-12-01T03:05:48+00:00",
+   "tags": [
+    "middle_east",
+    "russia",
+    "western",
+    "tier-A"
+   ],
+   "_parallax": {
+    "cluster_id": 4546,
+    "event_date": "2026-11-30",
+    "tier": "A",
+    "tier_label": "Confirmed globally",
+    "regions": [
+     "middle_east",
+     "russia",
+     "western"
+    ],
+    "article_count": 5,
+    "source_count": 5,
+    "sources": [
+     {
+      "name": "France 24",
+      "region": "western",
+      "country": "FR",
+      "url": "https://www.france24.com/en/tv-shows/spotlight/20261129-estonia-closing-the-russian-border-fair-or-folly"
+     },
+     {
+      "name": "BBC World",
+      "region": "western",
+      "country": "UK",
+      "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss"
      },
      {
       "name": "Al Jazeera",
       "region": "middle_east",
       "country": "QA",
-      "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift?traffic_source=rss"
      },
      {
-      "name": "Middle East Eye",
-      "region": "middle_east",
-      "country": "UK",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/spacex-says-wapo-report-iran-using-starlink-attack-us-false"
+      "name": "TASS",
+      "region": "russia",
+      "country": "RU",
+      "url": "https://tass.com/world/2227191"
+     },
+     {
+      "name": "The Moscow Times",
+      "region": "russia",
+      "country": "RU",
+      "url": "https://www.themoscowtimes.com/2026/11/30/kremlin-warns-of-suffering-ahead-of-estonian-border-closure-a812407"
      }
     ],
-    "full_analysis_url": "https://bbnss.github.io/parallax/archive/full/4522.json",
+    "full_analysis_url": "https://bbnss.github.io/parallax/archive/full/4546.json",
     "languages": [
      "en",
      "it",
