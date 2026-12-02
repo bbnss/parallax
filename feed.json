@@ -5,46 +5,52 @@
  "feed_url": "https://bbnss.github.io/parallax/feed.json",
  "description": "Same event, different vantage points. Geopolitical news compared across Western, Eastern, Middle Eastern and Russian outlets.",
  "language": "en",
- "_generated_at": "2026-12-01T03:55:23Z",
+ "_generated_at": "2026-12-02T04:09:43Z",
  "items": [
   {
-   "id": "2026-12-01-houthis-claim-responsibility-for-attack-on-gas-facility-in-s",
-   "url": "https://bbnss.github.io/parallax/#/s/2026-12-01-houthis-claim-responsibility-for-attack-on-gas-facility-in-s",
-   "title": "Houthi drone attack causes fire at a gas facility in Saudi Arabia's Khamis Mushait.",
-   "content_text": "On December 1, 2026, a Houthi drone strike hit a private gas facility in Khamis Mushait, Saudi Arabia, causing a fire at the distribution site. While all sources confirm the location and the actors involved, coverage differs regarding the scale of the impact. Middle Eastern outlets emphasize the \"limited\" nature of the damage and lack of injuries based on official statements, whereas other reports focus on the broader implications of the fire.",
-   "summary": "On December 1, 2026, a Houthi drone strike hit a private gas facility in Khamis Mushait, Saudi Arabia, causing a fire at the distribution site. While all sources confirm the location and the actors involved, coverage differs regarding the scale of the impact. Middle Eastern outlets emphasize the \"limited\" nature of the damage and lack of injuries based on official statements, whereas other reports focus on the broader implications of the fire.",
-   "date_published": "2026-12-01T03:04:18+00:00",
+   "id": "2026-12-01-canadian-government-detects-suspected-ai-assisted-cyberattac",
+   "url": "https://bbnss.github.io/parallax/#/s/2026-12-01-canadian-government-detects-suspected-ai-assisted-cyberattac",
+   "title": "Canadian government officials report a cyberattack suspected to have been assisted by artificial intelligence.",
+   "content_text": "On December 1, 2026, the Canadian government confirmed a sophisticated cyberattack on its export permit systems that utilized artificial intelligence. While all sources agree on the technical facts and the resulting service shutdowns, reporting differs in framing. Western outlets focus on the incident as a manageable security hurdle and a trend in infrastructure risks, whereas Russian coverage emphasizes the breach as a high-speed weapon of technological warfare highlighting systemic vulnerabilities in modern software.",
+   "summary": "On December 1, 2026, the Canadian government confirmed a sophisticated cyberattack on its export permit systems that utilized artificial intelligence. While all sources agree on the technical facts and the resulting service shutdowns, reporting differs in framing. Western outlets focus on the incident as a manageable security hurdle and a trend in infrastructure risks, whereas Russian coverage emphasizes the breach as a high-speed weapon of technological warfare highlighting systemic vulnerabilities in modern software.",
+   "date_published": "2026-12-02T03:11:54+00:00",
    "tags": [
-    "middle_east",
     "russia",
+    "western",
     "tier-C"
    ],
    "_parallax": {
-    "cluster_id": 4545,
+    "cluster_id": 4582,
     "event_date": "2026-12-01",
     "tier": "C",
     "tier_label": "Partial coverage",
     "regions": [
-     "middle_east",
-     "russia"
+     "russia",
+     "western"
     ],
     "article_count": 3,
-    "source_count": 2,
+    "source_count": 3,
     "sources": [
      {
-      "name": "Middle East Eye",
-      "region": "middle_east",
-      "country": "UK",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-claim-responsibility-attack-gas-facility-saudi-arabia"
+      "name": "NPR World",
+      "region": "western",
+      "country": "US",
+      "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack"
      },
      {
-      "name": "TASS",
+      "name": "RT",
       "region": "russia",
       "country": "RU",
-      "url": "https://tass.com/world/2227195"
+      "url": "https://rt-english.com/news/649556-canada-ai-cyberattack-government-websites/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+     },
+     {
+      "name": "Euronews",
+      "region": "western",
+      "country": "EU",
+      "url": "https://www.euronews.com/2026/12/01/canadian-government-says-it-was-targeted-by-ai-enabled-cyberattack"
      }
     ],
-    "full_analysis_url": "https://bbnss.github.io/parallax/archive/full/4545.json",
+    "full_analysis_url": "https://bbnss.github.io/parallax/archive/full/4582.json",
     "languages": [
      "en",
      "it",
@@ -55,25 +61,198 @@
    }
   },
   {
-   "id": "2026-12-01-lebanon-arrests-syrian-ex-general-wanted-in-connection-with",
-   "url": "https://bbnss.github.io/parallax/#/s/2026-12-01-lebanon-arrests-syrian-ex-general-wanted-in-connection-with",
-   "title": "Lebanon arrests a former Syrian military official wanted in connection with chemical weapons attacks.",
-   "content_text": "Lebanese authorities arrested Bassam al-Hassan, a former Syrian military official and suspect in the 2013 sarin gas attacks, following an Interpol warrant from France. While both Western and Russian outlets confirm the arrest and his role in chemical weapons investigations, their framing differs significantly. Western media emphasizes human rights, \"crimes against humanity,\" and the plight of missing Western journalists, whereas Russian reports focus on the clinical legal procedures and the technicalities of the international judicial investigation.",
-   "summary": "Lebanese authorities arrested Bassam al-Hassan, a former Syrian military official and suspect in the 2013 sarin gas attacks, following an Interpol warrant from France. While both Western and Russian outlets confirm the arrest and his role in chemical weapons investigations, their framing differs significantly. Western media emphasizes human rights, \"crimes against humanity,\" and the plight of missing Western journalists, whereas Russian reports focus on the clinical legal procedures and the technicalities of the international judicial investigation.",
-   "date_published": "2026-12-01T03:02:46+00:00",
+   "id": "2026-12-01-israeli-extremists-set-fire-to-west-bank-churches-as-us-envo",
+   "url": "https://bbnss.github.io/parallax/#/s/2026-12-01-israeli-extremists-set-fire-to-west-bank-churches-as-us-envo",
+   "title": "Israeli settlers set fire to several churches and a vehicle in the West Bank.",
+   "content_text": "On December 1, 2026, Israeli settlers set fire to churches and a vehicle in the West Bank villages of Taybeh and Aboud. Western outlets like the BBC and Euronews frame the incident as a local security breach by extremists, focusing on the official condemnation and ongoing police investigations. Conversely, Russian state media via TASS emphasizes the symbolic desecration of holy sites, framing the arson as a broader act of terror against international religious heritage.",
+   "summary": "On December 1, 2026, Israeli settlers set fire to churches and a vehicle in the West Bank villages of Taybeh and Aboud. Western outlets like the BBC and Euronews frame the incident as a local security breach by extremists, focusing on the official condemnation and ongoing police investigations. Conversely, Russian state media via TASS emphasizes the symbolic desecration of holy sites, framing the arson as a broader act of terror against international religious heritage.",
+   "date_published": "2026-12-02T03:10:25+00:00",
+   "tags": [
+    "russia",
+    "western",
+    "tier-C"
+   ],
+   "_parallax": {
+    "cluster_id": 4580,
+    "event_date": "2026-12-01",
+    "tier": "C",
+    "tier_label": "Partial coverage",
+    "regions": [
+     "russia",
+     "western"
+    ],
+    "article_count": 3,
+    "source_count": 3,
+    "sources": [
+     {
+      "name": "BBC World",
+      "region": "western",
+      "country": "UK",
+      "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "RT",
+      "region": "russia",
+      "country": "RU",
+      "url": "https://rt-english.com/news/649560-israeli-settlers-violence-churches/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+     },
+     {
+      "name": "Euronews",
+      "region": "western",
+      "country": "EU",
+      "url": "https://www.euronews.com/2026/12/01/israeli-settlers-set-fire-to-churches-and-priests-vehicle-in-occupied-west-bank"
+     }
+    ],
+    "full_analysis_url": "https://bbnss.github.io/parallax/archive/full/4580.json",
+    "languages": [
+     "en",
+     "it",
+     "es",
+     "de",
+     "fr"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-01-macron-tells-trump-not-to-interfere-in-french-presidential-e",
+   "url": "https://bbnss.github.io/parallax/#/s/2026-12-01-macron-tells-trump-not-to-interfere-in-french-presidential-e",
+   "title": "French President Macron warns Donald Trump against interfering in the French presidential election.",
+   "content_text": "French President Emmanuel Macron warned U.S. President Donald Trump against interfering in the upcoming French presidential election following Trump's comments regarding candidate Marine Le Pen. While both Western and Russian outlets report the exchange, they differ in their framing of Macron's motives. Western media emphasizes the defense of national sovereignty and democratic integrity against external meddling, whereas Russian state media frames the warning as a plea for reciprocal diplomatic respect regarding the limits of superpower influence.",
+   "summary": "French President Emmanuel Macron warned U.S. President Donald Trump against interfering in the upcoming French presidential election following Trump's comments regarding candidate Marine Le Pen. While both Western and Russian outlets report the exchange, they differ in their framing of Macron's motives. Western media emphasizes the defense of national sovereignty and democratic integrity against external meddling, whereas Russian state media frames the warning as a plea for reciprocal diplomatic respect regarding the limits of superpower influence.",
+   "date_published": "2026-12-02T03:08:52+00:00",
+   "tags": [
+    "russia",
+    "western",
+    "tier-C"
+   ],
+   "_parallax": {
+    "cluster_id": 4578,
+    "event_date": "2026-12-01",
+    "tier": "C",
+    "tier_label": "Partial coverage",
+    "regions": [
+     "russia",
+     "western"
+    ],
+    "article_count": 3,
+    "source_count": 3,
+    "sources": [
+     {
+      "name": "France 24",
+      "region": "western",
+      "country": "FR",
+      "url": "https://www.france24.com/en/france/20261201-macron-trump-french-presidential-election"
+     },
+     {
+      "name": "DW News",
+      "region": "western",
+      "country": "DE",
+      "url": "https://www.dw.com/en/france-s-macron-warns-us-president-trump-not-to-interfere-in-election/a-80102781?maca=en-rss-en-world-4025-xml-mrss"
+     },
+     {
+      "name": "RT",
+      "region": "russia",
+      "country": "RU",
+      "url": "https://rt-english.com/news/649567-macron-trump-election-meddling/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+     }
+    ],
+    "full_analysis_url": "https://bbnss.github.io/parallax/archive/full/4578.json",
+    "languages": [
+     "en",
+     "it",
+     "es",
+     "de",
+     "fr"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-01-jensen-huang-tells-us-congress-he-doesn-t-believe-he-gave-se",
+   "url": "https://bbnss.github.io/parallax/#/s/2026-12-01-jensen-huang-tells-us-congress-he-doesn-t-believe-he-gave-se",
+   "title": "Nvidia CEO Jensen Huang testifies before US Congress regarding allegations of sharing sensitive information.",
+   "content_text": "Nvidia CEO Jensen Huang testified before the U.S. Congress regarding allegations that sensitive information and restricted AI chips were diverted to China through a personal relationship with a suspected intelligence asset. Following the scandal, Nvidia began overhauling its export control policies. Western outlets emphasize the \"sex-and-espionage\" narrative, focusing on the personal scandal's impact on national security. Conversely, Eastern reporting focuses on Huang’s procedural defense, highlighting his insistence on legal compliance and his refusal to admit to any wrongdoing.",
+   "summary": "Nvidia CEO Jensen Huang testified before the U.S. Congress regarding allegations that sensitive information and restricted AI chips were diverted to China through a personal relationship with a suspected intelligence asset. Following the scandal, Nvidia began overhauling its export control policies. Western outlets emphasize the \"sex-and-espionage\" narrative, focusing on the personal scandal's impact on national security. Conversely, Eastern reporting focuses on Huang’s procedural defense, highlighting his insistence on legal compliance and his refusal to admit to any wrongdoing.",
+   "date_published": "2026-12-02T03:07:13+00:00",
    "tags": [
     "eastern",
+    "middle_east",
+    "western",
+    "tier-A"
+   ],
+   "_parallax": {
+    "cluster_id": 4575,
+    "event_date": "2026-12-01",
+    "tier": "A",
+    "tier_label": "Confirmed globally",
+    "regions": [
+     "eastern",
+     "middle_east",
+     "western"
+    ],
+    "article_count": 6,
+    "source_count": 5,
+    "sources": [
+     {
+      "name": "BBC World",
+      "region": "western",
+      "country": "UK",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Channel News Asia",
+      "region": "eastern",
+      "country": "SG",
+      "url": "https://www.channelnewsasia.com/world/jensen-huang-congress-testimony-nvidia-ceo-6596606"
+     },
+     {
+      "name": "Al Jazeera",
+      "region": "middle_east",
+      "country": "QA",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/nvidia-ceo-tells-congress-he-did-nothing-wrong?traffic_source=rss"
+     },
+     {
+      "name": "El Pais English",
+      "region": "western",
+      "country": "ES",
+      "url": "https://english.elpais.com/usa/2026-12-01/jensen-huang-tells-congress-he-never-believed-alice-huang-was-a-spy.html"
+     },
+     {
+      "name": "Euronews",
+      "region": "western",
+      "country": "EU",
+      "url": "https://www.euronews.com/2026/12/01/nvidias-jensen-huang-faces-us-congress-for-questioning-over-spy-scandal"
+     }
+    ],
+    "full_analysis_url": "https://bbnss.github.io/parallax/archive/full/4575.json",
+    "languages": [
+     "en",
+     "it",
+     "es",
+     "de",
+     "fr"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-01-hezbollah-supporters-take-to-beirut-streets-over-explosives",
+   "url": "https://bbnss.github.io/parallax/#/s/2026-12-01-hezbollah-supporters-take-to-beirut-streets-over-explosives",
+   "title": "Protesters gather in Beirut following a government decision regarding a court case involving explosives.",
+   "content_text": "On December 1, 2026, the Lebanese government referred a case involving thirteen individuals accused of smuggling explosives to the Judicial Council, sparking widespread protests and road blockades by Hezbollah supporters. Middle Eastern outlets frame the event as a domestic ideological conflict, focusing on the \"high treason\" rhetoric and the tension between the state and Hezbollah. In contrast, Russian coverage emphasizes the physical escalation of the unrest and the resulting casualties.",
+   "summary": "On December 1, 2026, the Lebanese government referred a case involving thirteen individuals accused of smuggling explosives to the Judicial Council, sparking widespread protests and road blockades by Hezbollah supporters. Middle Eastern outlets frame the event as a domestic ideological conflict, focusing on the \"high treason\" rhetoric and the tension between the state and Hezbollah. In contrast, Russian coverage emphasizes the physical escalation of the unrest and the resulting casualties.",
+   "date_published": "2026-12-02T03:05:37+00:00",
+   "tags": [
+    "middle_east",
     "russia",
     "western",
     "tier-B"
    ],
    "_parallax": {
-    "cluster_id": 4543,
+    "cluster_id": 4571,
     "event_date": "2026-12-01",
     "tier": "B",
     "tier_label": "Cross-bloc coverage",
     "regions": [
-     "eastern",
+     "middle_east",
      "russia",
      "western"
     ],
@@ -81,177 +260,31 @@
     "source_count": 4,
     "sources": [
      {
-      "name": "BBC World",
-      "region": "western",
-      "country": "UK",
-      "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "NPR World",
-      "region": "western",
-      "country": "US",
-      "url": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice"
-     },
-     {
-      "name": "Channel News Asia",
-      "region": "eastern",
-      "country": "SG",
-      "url": "https://www.channelnewsasia.com/world/assad-al-hassan-syria-lebanon-chemical-attack-6593861"
-     },
-     {
-      "name": "TASS",
-      "region": "russia",
-      "country": "RU",
-      "url": "https://tass.com/world/2227123"
-     }
-    ],
-    "full_analysis_url": "https://bbnss.github.io/parallax/archive/full/4543.json",
-    "languages": [
-     "en",
-     "it",
-     "es",
-     "de",
-     "fr"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-01-north-korea-s-kim-jong-un-heads-to-china-for-state-visit",
-   "url": "https://bbnss.github.io/parallax/#/s/2026-12-01-north-korea-s-kim-jong-un-heads-to-china-for-state-visit",
-   "title": "North Korean Leader Kim Jong Un Travels to China for a State Visit with Xi Jinping",
-   "content_text": "North Korean leader Kim Jong Un traveled to China on December 1, 2026, for a state visit with President Xi Jinping. While all sources confirm the logistics of the train journey and the official invitation, coverage diverges on the visit's primary implications. Western outlets frame the meeting as a strategic move regarding nuclear security and U.S. relations, whereas Eastern and Russian sources emphasize the strengthening of bilateral ties and the ceremonial significance of the milestone.",
-   "summary": "North Korean leader Kim Jong Un traveled to China on December 1, 2026, for a state visit with President Xi Jinping. While all sources confirm the logistics of the train journey and the official invitation, coverage diverges on the visit's primary implications. Western outlets frame the meeting as a strategic move regarding nuclear security and U.S. relations, whereas Eastern and Russian sources emphasize the strengthening of bilateral ties and the ceremonial significance of the milestone.",
-   "date_published": "2026-12-01T03:00:53+00:00",
-   "tags": [
-    "eastern",
-    "russia",
-    "western",
-    "tier-A"
-   ],
-   "_parallax": {
-    "cluster_id": 4539,
-    "event_date": "2026-12-01",
-    "tier": "A",
-    "tier_label": "Confirmed globally",
-    "regions": [
-     "eastern",
-     "russia",
-     "western"
-    ],
-    "article_count": 9,
-    "source_count": 7,
-    "sources": [
-     {
-      "name": "BBC World",
-      "region": "western",
-      "country": "UK",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "DW News",
-      "region": "western",
-      "country": "DE",
-      "url": "https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-world-4025-xml-mrss"
-     },
-     {
-      "name": "NPR World",
-      "region": "western",
-      "country": "US",
-      "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit"
-     },
-     {
-      "name": "CGTN",
-      "region": "eastern",
-      "country": "CN",
-      "url": "https://news.cgtn.com/news/2026-11-30/DPRK-top-leader-to-pay-state-visit-to-China-1Sua6iVsrg4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
-     },
-     {
-      "name": "Times of India",
-      "region": "eastern",
-      "country": "IN",
-      "url": "https://timesofindia.indiatimes.com/world/rest-of-world/kim-jong-un-leaves-for-china-on-private-train-set-for-talks-with-xi-jinping/articleshow/136310868.cms"
-     },
-     {
-      "name": "RT",
-      "region": "russia",
-      "country": "RU",
-      "url": "https://rt-english.com/news/649510-north-korea-kim-china/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
-     },
-     {
-      "name": "Euronews",
-      "region": "western",
-      "country": "EU",
-      "url": "https://www.euronews.com/2026/11/30/north-korean-leader-kim-jong-un-to-visit-china-on-state-visit"
-     }
-    ],
-    "full_analysis_url": "https://bbnss.github.io/parallax/archive/full/4539.json",
-    "languages": [
-     "en",
-     "it",
-     "es",
-     "de",
-     "fr"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-30-estonia-closing-the-russian-border-fair-or-folly",
-   "url": "https://bbnss.github.io/parallax/#/s/2026-11-30-estonia-closing-the-russian-border-fair-or-folly",
-   "title": "Estonia implements a closure of its border crossings with Russia amid rising regional tensions.",
-   "content_text": "Estonia closed its road and pedestrian border crossings with Russia at Narva-1, Luhamaa, and Koidula on December 1, 2026, for at least six months. Western outlets frame the move as a necessary security response to specific acts of sabotage and arson, while also highlighting the logistical hardships faced by local residents. Conversely, Russian outlets emphasize the Kremlin's warnings of public suffering, framing the decision as a unilateral act of isolation that targets the common people.",
-   "summary": "Estonia closed its road and pedestrian border crossings with Russia at Narva-1, Luhamaa, and Koidula on December 1, 2026, for at least six months. Western outlets frame the move as a necessary security response to specific acts of sabotage and arson, while also highlighting the logistical hardships faced by local residents. Conversely, Russian outlets emphasize the Kremlin's warnings of public suffering, framing the decision as a unilateral act of isolation that targets the common people.",
-   "date_published": "2026-12-01T03:05:48+00:00",
-   "tags": [
-    "middle_east",
-    "russia",
-    "western",
-    "tier-A"
-   ],
-   "_parallax": {
-    "cluster_id": 4546,
-    "event_date": "2026-11-30",
-    "tier": "A",
-    "tier_label": "Confirmed globally",
-    "regions": [
-     "middle_east",
-     "russia",
-     "western"
-    ],
-    "article_count": 5,
-    "source_count": 5,
-    "sources": [
-     {
       "name": "France 24",
       "region": "western",
       "country": "FR",
-      "url": "https://www.france24.com/en/tv-shows/spotlight/20261129-estonia-closing-the-russian-border-fair-or-folly"
-     },
-     {
-      "name": "BBC World",
-      "region": "western",
-      "country": "UK",
-      "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.france24.com/en/middle-east/20261201-lebanon-hezbollah-explosives-beirut-protests"
      },
      {
       "name": "Al Jazeera",
       "region": "middle_east",
       "country": "QA",
-      "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift?traffic_source=rss"
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/protests-erupt-in-beirut-over-hezbollah-explosives-case?traffic_source=rss"
      },
      {
-      "name": "TASS",
-      "region": "russia",
-      "country": "RU",
-      "url": "https://tass.com/world/2227191"
+      "name": "Middle East Eye",
+      "region": "middle_east",
+      "country": "UK",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-says-lebanese-government-decision-explosives-case-amounts-high"
      },
      {
-      "name": "The Moscow Times",
+      "name": "RT",
       "region": "russia",
       "country": "RU",
-      "url": "https://www.themoscowtimes.com/2026/11/30/kremlin-warns-of-suffering-ahead-of-estonian-border-closure-a812407"
+      "url": "https://rt-english.com/news/649575-hezbollah-unrest-beirut-court/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
      }
     ],
-    "full_analysis_url": "https://bbnss.github.io/parallax/archive/full/4546.json",
+    "full_analysis_url": "https://bbnss.github.io/parallax/archive/full/4571.json",
     "languages": [
      "en",
      "it",

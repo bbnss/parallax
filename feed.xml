@@ -6,42 +6,50 @@
 <description>Same event, different vantage points. Geopolitical news compared across Western, Eastern, Middle Eastern and Russian outlets.</description>
 <language>en</language>
 <atom:link href="https://bbnss.github.io/parallax/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 01 Dec 2026 03:55:23 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 04:09:43 +0000</lastBuildDate>
 <item>
-<title>Houthi drone attack causes fire at a gas facility in Saudi Arabia's Khamis Mushait.</title>
-<link>https://bbnss.github.io/parallax/#/s/2026-12-01-houthis-claim-responsibility-for-attack-on-gas-facility-in-s</link>
-<guid isPermaLink="false">2026-12-01-houthis-claim-responsibility-for-attack-on-gas-facility-in-s</guid>
-<pubDate>Tue, 01 Dec 2026 03:04:18 +0000</pubDate>
-<description>On December 1, 2026, a Houthi drone strike hit a private gas facility in Khamis Mushait, Saudi Arabia, causing a fire at the distribution site. While all sources confirm the location and the actors involved, coverage differs regarding the scale of the impact. Middle Eastern outlets emphasize the "limited" nature of the damage and lack of injuries based on official statements, whereas other reports focus on the broader implications of the fire.</description>
+<title>Canadian government officials report a cyberattack suspected to have been assisted by artificial intelligence.</title>
+<link>https://bbnss.github.io/parallax/#/s/2026-12-01-canadian-government-detects-suspected-ai-assisted-cyberattac</link>
+<guid isPermaLink="false">2026-12-01-canadian-government-detects-suspected-ai-assisted-cyberattac</guid>
+<pubDate>Wed, 02 Dec 2026 03:11:54 +0000</pubDate>
+<description>On December 1, 2026, the Canadian government confirmed a sophisticated cyberattack on its export permit systems that utilized artificial intelligence. While all sources agree on the technical facts and the resulting service shutdowns, reporting differs in framing. Western outlets focus on the incident as a manageable security hurdle and a trend in infrastructure risks, whereas Russian coverage emphasizes the breach as a high-speed weapon of technological warfare highlighting systemic vulnerabilities in modern software.</description>
+<category>russia</category>
+<category>western</category>
+</item>
+<item>
+<title>Israeli settlers set fire to several churches and a vehicle in the West Bank.</title>
+<link>https://bbnss.github.io/parallax/#/s/2026-12-01-israeli-extremists-set-fire-to-west-bank-churches-as-us-envo</link>
+<guid isPermaLink="false">2026-12-01-israeli-extremists-set-fire-to-west-bank-churches-as-us-envo</guid>
+<pubDate>Wed, 02 Dec 2026 03:10:25 +0000</pubDate>
+<description>On December 1, 2026, Israeli settlers set fire to churches and a vehicle in the West Bank villages of Taybeh and Aboud. Western outlets like the BBC and Euronews frame the incident as a local security breach by extremists, focusing on the official condemnation and ongoing police investigations. Conversely, Russian state media via TASS emphasizes the symbolic desecration of holy sites, framing the arson as a broader act of terror against international religious heritage.</description>
+<category>russia</category>
+<category>western</category>
+</item>
+<item>
+<title>French President Macron warns Donald Trump against interfering in the French presidential election.</title>
+<link>https://bbnss.github.io/parallax/#/s/2026-12-01-macron-tells-trump-not-to-interfere-in-french-presidential-e</link>
+<guid isPermaLink="false">2026-12-01-macron-tells-trump-not-to-interfere-in-french-presidential-e</guid>
+<pubDate>Wed, 02 Dec 2026 03:08:52 +0000</pubDate>
+<description>French President Emmanuel Macron warned U.S. President Donald Trump against interfering in the upcoming French presidential election following Trump's comments regarding candidate Marine Le Pen. While both Western and Russian outlets report the exchange, they differ in their framing of Macron's motives. Western media emphasizes the defense of national sovereignty and democratic integrity against external meddling, whereas Russian state media frames the warning as a plea for reciprocal diplomatic respect regarding the limits of superpower influence.</description>
+<category>russia</category>
+<category>western</category>
+</item>
+<item>
+<title>Nvidia CEO Jensen Huang testifies before US Congress regarding allegations of sharing sensitive information.</title>
+<link>https://bbnss.github.io/parallax/#/s/2026-12-01-jensen-huang-tells-us-congress-he-doesn-t-believe-he-gave-se</link>
+<guid isPermaLink="false">2026-12-01-jensen-huang-tells-us-congress-he-doesn-t-believe-he-gave-se</guid>
+<pubDate>Wed, 02 Dec 2026 03:07:13 +0000</pubDate>
+<description>Nvidia CEO Jensen Huang testified before the U.S. Congress regarding allegations that sensitive information and restricted AI chips were diverted to China through a personal relationship with a suspected intelligence asset. Following the scandal, Nvidia began overhauling its export control policies. Western outlets emphasize the "sex-and-espionage" narrative, focusing on the personal scandal's impact on national security. Conversely, Eastern reporting focuses on Huang’s procedural defense, highlighting his insistence on legal compliance and his refusal to admit to any wrongdoing.</description>
+<category>eastern</category>
 <category>middle_east</category>
-<category>russia</category>
-</item>
-<item>
-<title>Lebanon arrests a former Syrian military official wanted in connection with chemical weapons attacks.</title>
-<link>https://bbnss.github.io/parallax/#/s/2026-12-01-lebanon-arrests-syrian-ex-general-wanted-in-connection-with</link>
-<guid isPermaLink="false">2026-12-01-lebanon-arrests-syrian-ex-general-wanted-in-connection-with</guid>
-<pubDate>Tue, 01 Dec 2026 03:02:46 +0000</pubDate>
-<description>Lebanese authorities arrested Bassam al-Hassan, a former Syrian military official and suspect in the 2013 sarin gas attacks, following an Interpol warrant from France. While both Western and Russian outlets confirm the arrest and his role in chemical weapons investigations, their framing differs significantly. Western media emphasizes human rights, "crimes against humanity," and the plight of missing Western journalists, whereas Russian reports focus on the clinical legal procedures and the technicalities of the international judicial investigation.</description>
-<category>eastern</category>
-<category>russia</category>
 <category>western</category>
 </item>
 <item>
-<title>North Korean Leader Kim Jong Un Travels to China for a State Visit with Xi Jinping</title>
-<link>https://bbnss.github.io/parallax/#/s/2026-12-01-north-korea-s-kim-jong-un-heads-to-china-for-state-visit</link>
-<guid isPermaLink="false">2026-12-01-north-korea-s-kim-jong-un-heads-to-china-for-state-visit</guid>
-<pubDate>Tue, 01 Dec 2026 03:00:53 +0000</pubDate>
-<description>North Korean leader Kim Jong Un traveled to China on December 1, 2026, for a state visit with President Xi Jinping. While all sources confirm the logistics of the train journey and the official invitation, coverage diverges on the visit's primary implications. Western outlets frame the meeting as a strategic move regarding nuclear security and U.S. relations, whereas Eastern and Russian sources emphasize the strengthening of bilateral ties and the ceremonial significance of the milestone.</description>
-<category>eastern</category>
-<category>russia</category>
-<category>western</category>
-</item>
-<item>
-<title>Estonia implements a closure of its border crossings with Russia amid rising regional tensions.</title>
-<link>https://bbnss.github.io/parallax/#/s/2026-11-30-estonia-closing-the-russian-border-fair-or-folly</link>
-<guid isPermaLink="false">2026-11-30-estonia-closing-the-russian-border-fair-or-folly</guid>
-<pubDate>Tue, 01 Dec 2026 03:05:48 +0000</pubDate>
-<description>Estonia closed its road and pedestrian border crossings with Russia at Narva-1, Luhamaa, and Koidula on December 1, 2026, for at least six months. Western outlets frame the move as a necessary security response to specific acts of sabotage and arson, while also highlighting the logistical hardships faced by local residents. Conversely, Russian outlets emphasize the Kremlin's warnings of public suffering, framing the decision as a unilateral act of isolation that targets the common people.</description>
+<title>Protesters gather in Beirut following a government decision regarding a court case involving explosives.</title>
+<link>https://bbnss.github.io/parallax/#/s/2026-12-01-hezbollah-supporters-take-to-beirut-streets-over-explosives</link>
+<guid isPermaLink="false">2026-12-01-hezbollah-supporters-take-to-beirut-streets-over-explosives</guid>
+<pubDate>Wed, 02 Dec 2026 03:05:37 +0000</pubDate>
+<description>On December 1, 2026, the Lebanese government referred a case involving thirteen individuals accused of smuggling explosives to the Judicial Council, sparking widespread protests and road blockades by Hezbollah supporters. Middle Eastern outlets frame the event as a domestic ideological conflict, focusing on the "high treason" rhetoric and the tension between the state and Hezbollah. In contrast, Russian coverage emphasizes the physical escalation of the unrest and the resulting casualties.</description>
 <category>middle_east</category>
 <category>russia</category>
 <category>western</category>
