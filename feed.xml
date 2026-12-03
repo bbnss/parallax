@@ -6,50 +6,23 @@
 <description>Same event, different vantage points. Geopolitical news compared across Western, Eastern, Middle Eastern and Russian outlets.</description>
 <language>en</language>
 <atom:link href="https://bbnss.github.io/parallax/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 02 Dec 2026 04:09:43 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 03:53:19 +0000</lastBuildDate>
 <item>
-<title>Canadian government officials report a cyberattack suspected to have been assisted by artificial intelligence.</title>
-<link>https://bbnss.github.io/parallax/#/s/2026-12-01-canadian-government-detects-suspected-ai-assisted-cyberattac</link>
-<guid isPermaLink="false">2026-12-01-canadian-government-detects-suspected-ai-assisted-cyberattac</guid>
-<pubDate>Wed, 02 Dec 2026 03:11:54 +0000</pubDate>
-<description>On December 1, 2026, the Canadian government confirmed a sophisticated cyberattack on its export permit systems that utilized artificial intelligence. While all sources agree on the technical facts and the resulting service shutdowns, reporting differs in framing. Western outlets focus on the incident as a manageable security hurdle and a trend in infrastructure risks, whereas Russian coverage emphasizes the breach as a high-speed weapon of technological warfare highlighting systemic vulnerabilities in modern software.</description>
+<title>Russian strikes across Ukraine cause significant casualties and damage to the German embassy in Kyiv.</title>
+<link>https://bbnss.github.io/parallax/#/s/2026-12-03-german-embassy-in-kyiv-damaged-as-25-killed-in-russian-attac</link>
+<guid isPermaLink="false">2026-12-03-german-embassy-in-kyiv-damaged-as-25-killed-in-russian-attac</guid>
+<pubDate>Thu, 03 Dec 2026 03:03:03 +0000</pubDate>
+<description>On December 3, 2026, Russian drone and missile strikes hit several locations in Ukraine, including a bus station in Kharkiv and areas near the German embassy in Kyiv, causing significant damage and at least 17 to 24 casualties. Western outlets focus on the violation of diplomatic spaces and the escalation of winter infrastructure attacks. In contrast, Russian-aligned sources emphasize the scale of their logistical operations and the human costs of Ukrainian actions.</description>
 <category>russia</category>
 <category>western</category>
 </item>
 <item>
-<title>Israeli settlers set fire to several churches and a vehicle in the West Bank.</title>
-<link>https://bbnss.github.io/parallax/#/s/2026-12-01-israeli-extremists-set-fire-to-west-bank-churches-as-us-envo</link>
-<guid isPermaLink="false">2026-12-01-israeli-extremists-set-fire-to-west-bank-churches-as-us-envo</guid>
-<pubDate>Wed, 02 Dec 2026 03:10:25 +0000</pubDate>
-<description>On December 1, 2026, Israeli settlers set fire to churches and a vehicle in the West Bank villages of Taybeh and Aboud. Western outlets like the BBC and Euronews frame the incident as a local security breach by extremists, focusing on the official condemnation and ongoing police investigations. Conversely, Russian state media via TASS emphasizes the symbolic desecration of holy sites, framing the arson as a broader act of terror against international religious heritage.</description>
-<category>russia</category>
-<category>western</category>
-</item>
-<item>
-<title>French President Macron warns Donald Trump against interfering in the French presidential election.</title>
-<link>https://bbnss.github.io/parallax/#/s/2026-12-01-macron-tells-trump-not-to-interfere-in-french-presidential-e</link>
-<guid isPermaLink="false">2026-12-01-macron-tells-trump-not-to-interfere-in-french-presidential-e</guid>
-<pubDate>Wed, 02 Dec 2026 03:08:52 +0000</pubDate>
-<description>French President Emmanuel Macron warned U.S. President Donald Trump against interfering in the upcoming French presidential election following Trump's comments regarding candidate Marine Le Pen. While both Western and Russian outlets report the exchange, they differ in their framing of Macron's motives. Western media emphasizes the defense of national sovereignty and democratic integrity against external meddling, whereas Russian state media frames the warning as a plea for reciprocal diplomatic respect regarding the limits of superpower influence.</description>
-<category>russia</category>
-<category>western</category>
-</item>
-<item>
-<title>Nvidia CEO Jensen Huang testifies before US Congress regarding allegations of sharing sensitive information.</title>
-<link>https://bbnss.github.io/parallax/#/s/2026-12-01-jensen-huang-tells-us-congress-he-doesn-t-believe-he-gave-se</link>
-<guid isPermaLink="false">2026-12-01-jensen-huang-tells-us-congress-he-doesn-t-believe-he-gave-se</guid>
-<pubDate>Wed, 02 Dec 2026 03:07:13 +0000</pubDate>
-<description>Nvidia CEO Jensen Huang testified before the U.S. Congress regarding allegations that sensitive information and restricted AI chips were diverted to China through a personal relationship with a suspected intelligence asset. Following the scandal, Nvidia began overhauling its export control policies. Western outlets emphasize the "sex-and-espionage" narrative, focusing on the personal scandal's impact on national security. Conversely, Eastern reporting focuses on Huang’s procedural defense, highlighting his insistence on legal compliance and his refusal to admit to any wrongdoing.</description>
+<title>Senator Rubio warns that the conflict in Ukraine could spread to other countries.</title>
+<link>https://bbnss.github.io/parallax/#/s/2026-12-03-us-believes-all-states-possess-right-to-shoot-down-missiles</link>
+<guid isPermaLink="false">2026-12-03-us-believes-all-states-possess-right-to-shoot-down-missiles</guid>
+<pubDate>Thu, 03 Dec 2026 03:01:32 +0000</pubDate>
+<description>U.S. Secretary of State Marco Rubio issued a formal warning on December 3, 2026, that the conflict in Ukraine could expand beyond its current borders and threaten global stability. While all outlets report on Rubio's warning regarding the risks of a protracted stalemate, coverage differs significantly in its framing of the consequences. Middle Eastern and Russian sources focus on NATO's internal debates over defense spending and the specific risks to European security, while Western reporting emphasizes the broader systemic threat to the international order.</description>
 <category>eastern</category>
-<category>middle_east</category>
-<category>western</category>
-</item>
-<item>
-<title>Protesters gather in Beirut following a government decision regarding a court case involving explosives.</title>
-<link>https://bbnss.github.io/parallax/#/s/2026-12-01-hezbollah-supporters-take-to-beirut-streets-over-explosives</link>
-<guid isPermaLink="false">2026-12-01-hezbollah-supporters-take-to-beirut-streets-over-explosives</guid>
-<pubDate>Wed, 02 Dec 2026 03:05:37 +0000</pubDate>
-<description>On December 1, 2026, the Lebanese government referred a case involving thirteen individuals accused of smuggling explosives to the Judicial Council, sparking widespread protests and road blockades by Hezbollah supporters. Middle Eastern outlets frame the event as a domestic ideological conflict, focusing on the "high treason" rhetoric and the tension between the state and Hezbollah. In contrast, Russian coverage emphasizes the physical escalation of the unrest and the resulting casualties.</description>
 <category>middle_east</category>
 <category>russia</category>
 <category>western</category>
