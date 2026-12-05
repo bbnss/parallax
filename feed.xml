@@ -6,24 +6,65 @@
 <description>Same event, different vantage points. Geopolitical news compared across Western, Eastern, Middle Eastern and Russian outlets.</description>
 <language>en</language>
 <atom:link href="https://bbnss.github.io/parallax/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 03 Dec 2026 03:53:19 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 04:09:58 +0000</lastBuildDate>
 <item>
-<title>Russian strikes across Ukraine cause significant casualties and damage to the German embassy in Kyiv.</title>
-<link>https://bbnss.github.io/parallax/#/s/2026-12-03-german-embassy-in-kyiv-damaged-as-25-killed-in-russian-attac</link>
-<guid isPermaLink="false">2026-12-03-german-embassy-in-kyiv-damaged-as-25-killed-in-russian-attac</guid>
-<pubDate>Thu, 03 Dec 2026 03:03:03 +0000</pubDate>
-<description>On December 3, 2026, Russian drone and missile strikes hit several locations in Ukraine, including a bus station in Kharkiv and areas near the German embassy in Kyiv, causing significant damage and at least 17 to 24 casualties. Western outlets focus on the violation of diplomatic spaces and the escalation of winter infrastructure attacks. In contrast, Russian-aligned sources emphasize the scale of their logistical operations and the human costs of Ukrainian actions.</description>
+<title>Former Trump adviser John Bolton sentenced to six months in prison for mishandling classified materials.</title>
+<link>https://bbnss.github.io/parallax/#/s/2026-12-05-john-bolton-sentencing-could-trumps-former-adviser-go-to-pri</link>
+<guid isPermaLink="false">2026-12-05-john-bolton-sentencing-could-trumps-former-adviser-go-to-pri</guid>
+<pubDate>Sat, 05 Dec 2026 03:12:23 +0000</pubDate>
+<description>Former National Security Adviser John Bolton was sentenced to six months in prison for mishandling classified materials during his White House tenure. While all outlets reported the conviction, coverage diverged significantly regarding the motive and severity of the breach. Western media framed the case as a matter of personal negligence regarding memoir preparation, whereas Middle Eastern sources emphasized the legal gravity of espionage charges and the risk to national security.</description>
+<category>eastern</category>
+<category>middle_east</category>
 <category>russia</category>
 <category>western</category>
 </item>
 <item>
-<title>Senator Rubio warns that the conflict in Ukraine could spread to other countries.</title>
-<link>https://bbnss.github.io/parallax/#/s/2026-12-03-us-believes-all-states-possess-right-to-shoot-down-missiles</link>
-<guid isPermaLink="false">2026-12-03-us-believes-all-states-possess-right-to-shoot-down-missiles</guid>
-<pubDate>Thu, 03 Dec 2026 03:01:32 +0000</pubDate>
-<description>U.S. Secretary of State Marco Rubio issued a formal warning on December 3, 2026, that the conflict in Ukraine could expand beyond its current borders and threaten global stability. While all outlets report on Rubio's warning regarding the risks of a protracted stalemate, coverage differs significantly in its framing of the consequences. Middle Eastern and Russian sources focus on NATO's internal debates over defense spending and the specific risks to European security, while Western reporting emphasizes the broader systemic threat to the international order.</description>
+<title>Saudi-led coalition intercepts a Houthi ballistic missile launched toward the Riyadh region.</title>
+<link>https://bbnss.github.io/parallax/#/s/2026-12-05-saudi-led-coalition-says-houthi-missile-fired-towards-riyadh</link>
+<guid isPermaLink="false">2026-12-05-saudi-led-coalition-says-houthi-missile-fired-towards-riyadh</guid>
+<pubDate>Sat, 05 Dec 2026 03:10:22 +0000</pubDate>
+<description>On December 5, 2026, a Saudi-led coalition successfully intercepted a Houthi-launched ballistic missile targeting the Riyadh region. While all sources confirm the interception, coverage differs in the depth of context provided regarding the conflict's motives. Middle Eastern outlets frame the event as a specific act of defensive necessity against civilian infrastructure, whereas Russian state media provides a more streamlined report of the military action without the same level of local detail.</description>
 <category>eastern</category>
 <category>middle_east</category>
+<category>russia</category>
+</item>
+<item>
+<title>Russia summons UK and French ambassadors over the authenticity of a Macron-Burnham call transcript.</title>
+<link>https://bbnss.github.io/parallax/#/s/2026-12-05-crude-forgery-russia-summons-uk-french-ambassadors-over-fak</link>
+<guid isPermaLink="false">2026-12-05-crude-forgery-russia-summons-uk-french-ambassadors-over-fak</guid>
+<pubDate>Sat, 05 Dec 2026 03:08:56 +0000</pubDate>
+<description>Russia summoned the French and British ambassadors on December 5, 2026, following the circulation of a transcript allegedly detailing a call between President Macron and Prime Minister Burnham regarding the Ukraine conflict. Western outlets frame the transcript as a "crude forgery" and a propaganda tactic used to derail peace negotiations. In contrast, Eastern and Russian sources report the event with more neutral language or present the transcript as a credible revelation of Western military strategy.</description>
+<category>eastern</category>
+<category>russia</category>
+<category>western</category>
+</item>
+<item>
+<title>Donald Trump defends Nvidia CEO Jensen Huang following his questioning by members of Congress.</title>
+<link>https://bbnss.github.io/parallax/#/s/2026-12-05-trump-defends-jensen-huang-day-after-nvidia-ceo-s-grilling-i</link>
+<guid isPermaLink="false">2026-12-05-trump-defends-jensen-huang-day-after-nvidia-ceo-s-grilling-i</guid>
+<pubDate>Sat, 05 Dec 2026 03:06:53 +0000</pubDate>
+<description>Nvidia CEO Jensen Huang testified before the U.S. Congress regarding the smuggling of advanced AI chips into China and his ties to investigated entities. While both regions report on the testimony and Donald Trump’s subsequent defense of Huang, they differ in framing. Western outlets focus on the personal drama and political risks of the "smuggling" scandal, whereas Eastern outlets emphasize Huang’s corporate compliance and the resulting internal rifts within the Republican party.</description>
+<category>eastern</category>
+<category>western</category>
+</item>
+<item>
+<title>US F-16 fighter jet crashes near the Strait of Hormuz with pilot rescued by drone boat.</title>
+<link>https://bbnss.github.io/parallax/#/s/2026-12-05-us-f-16-fighter-jet-goes-down-near-strait-of-hormuz</link>
+<guid isPermaLink="false">2026-12-05-us-f-16-fighter-jet-goes-down-near-strait-of-hormuz</guid>
+<pubDate>Sat, 05 Dec 2026 03:05:14 +0000</pubDate>
+<description>On December 5, 2026, a U.S. F-16 fighter jet crashed near the Strait of Hormuz, and the pilot was rescued by an unmanned surface vessel. While all regions confirm the crash and the successful rescue, coverage diverges on the cause of the incident. Western outlets frame the event as a technical investigation with an emphasis on operational risks, whereas Middle Eastern sources frame it as a direct result of active warfare, highlighting potential Iranian missile involvement.</description>
+<category>eastern</category>
+<category>middle_east</category>
+<category>russia</category>
+<category>western</category>
+</item>
+<item>
+<title>North Korean Leader Kim Jong-un Conducts State Visit to Beijing to Meet with Xi Jinping</title>
+<link>https://bbnss.github.io/parallax/#/s/2026-12-02-north-korea-s-kim-meets-xi-on-china-state-visit</link>
+<guid isPermaLink="false">2026-12-02-north-korea-s-kim-meets-xi-on-china-state-visit</guid>
+<pubDate>Wed, 02 Dec 2026 03:03:57 +0000</pubDate>
+<description>North Korean leader Kim Jong-un conducted a state visit to Beijing on December 2, 2026, to meet with Chinese President Xi Jinping for high-level talks. Western outlets frame the visit as a response to failed Western diplomacy and a significant shift in South Korean regional dynamics. Conversely, Russian reporting emphasizes the proactive nature of the Sino-Korean alliance and the commitment to regional stability. Both regions agree on the meeting's historical significance but differ on its primary geopolitical motivations.</description>
+<category>eastern</category>
 <category>russia</category>
 <category>western</category>
 </item>
