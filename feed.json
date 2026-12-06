@@ -5,15 +5,118 @@
  "feed_url": "https://bbnss.github.io/parallax/feed.json",
  "description": "Same event, different vantage points. Geopolitical news compared across Western, Eastern, Middle Eastern and Russian outlets.",
  "language": "en",
- "_generated_at": "2026-12-05T04:09:58Z",
+ "_generated_at": "2026-12-06T03:44:58Z",
  "items": [
   {
-   "id": "2026-12-05-john-bolton-sentencing-could-trumps-former-adviser-go-to-pri",
-   "url": "https://bbnss.github.io/parallax/#/s/2026-12-05-john-bolton-sentencing-could-trumps-former-adviser-go-to-pri",
-   "title": "Former Trump adviser John Bolton sentenced to six months in prison for mishandling classified materials.",
-   "content_text": "Former National Security Adviser John Bolton was sentenced to six months in prison for mishandling classified materials during his White House tenure. While all outlets reported the conviction, coverage diverged significantly regarding the motive and severity of the breach. Western media framed the case as a matter of personal negligence regarding memoir preparation, whereas Middle Eastern sources emphasized the legal gravity of espionage charges and the risk to national security.",
-   "summary": "Former National Security Adviser John Bolton was sentenced to six months in prison for mishandling classified materials during his White House tenure. While all outlets reported the conviction, coverage diverged significantly regarding the motive and severity of the breach. Western media framed the case as a matter of personal negligence regarding memoir preparation, whereas Middle Eastern sources emphasized the legal gravity of espionage charges and the risk to national security.",
-   "date_published": "2026-12-05T03:12:23+00:00",
+   "id": "2026-12-06-three-foreigners-among-eight-killed-in-militant-attack-on-pa",
+   "url": "https://bbnss.github.io/parallax/#/s/2026-12-06-three-foreigners-among-eight-killed-in-militant-attack-on-pa",
+   "title": "Eight people, including three foreign nationals, killed in militant attack on a Pakistani mine",
+   "content_text": "On December 5, 2026, a militant group attacked the Reko Diq mining project in Pakistan, killing eight people, including three foreign nationals from Australia and South Africa. Western outlets frame the incident as a threat to international safety and global investment, emphasizing the vulnerability of foreign workers at a Canadian-operated site. Conversely, Middle Eastern and regional sources frame the event as a strike against national sovereignty, highlighting the role of the Pakistani military and the militants' intent to hinder regional economic progress.",
+   "summary": "On December 5, 2026, a militant group attacked the Reko Diq mining project in Pakistan, killing eight people, including three foreign nationals from Australia and South Africa. Western outlets frame the incident as a threat to international safety and global investment, emphasizing the vulnerability of foreign workers at a Canadian-operated site. Conversely, Middle Eastern and regional sources frame the event as a strike against national sovereignty, highlighting the role of the Pakistani military and the militants' intent to hinder regional economic progress.",
+   "date_published": "2026-12-06T02:50:07+00:00",
+   "tags": [
+    "eastern",
+    "middle_east",
+    "western",
+    "tier-A"
+   ],
+   "_parallax": {
+    "cluster_id": 4641,
+    "event_date": "2026-12-06",
+    "tier": "A",
+    "tier_label": "Confirmed globally",
+    "regions": [
+     "eastern",
+     "middle_east",
+     "western"
+    ],
+    "article_count": 12,
+    "source_count": 11,
+    "sources": [
+     {
+      "name": "BBC World",
+      "region": "western",
+      "country": "UK",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "DW News",
+      "region": "western",
+      "country": "DE",
+      "url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-world-4025-xml-mrss"
+     },
+     {
+      "name": "France 24",
+      "region": "western",
+      "country": "FR",
+      "url": "https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage"
+     },
+     {
+      "name": "NPR World",
+      "region": "western",
+      "country": "US",
+      "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage"
+     },
+     {
+      "name": "Il Post",
+      "region": "western",
+      "country": "IT",
+      "url": "https://www.ilpost.it/2026/12/05/pakistan-attacco-armato-miniera-belucistan-separatisti/"
+     },
+     {
+      "name": "ANSA Mondo",
+      "region": "western",
+      "country": "IT",
+      "url": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/05/pakistan-8-ostaggi-uccisi-dopo-attacco-a-miniera-morti-pure-7-miliziani_0da21cc8-7c2c-4fc4-9037-7013710ac5eb.html"
+     },
+     {
+      "name": "Channel News Asia",
+      "region": "eastern",
+      "country": "SG",
+      "url": "https://www.channelnewsasia.com/asia/pakistan-mine-attack-hostages-australia-6606631"
+     },
+     {
+      "name": "Al Jazeera",
+      "region": "middle_east",
+      "country": "QA",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss"
+     },
+     {
+      "name": "Middle East Eye",
+      "region": "middle_east",
+      "country": "UK",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-south-africans-australian-among-eight-civilians-killed-pakistan-mine"
+     },
+     {
+      "name": "Dawn",
+      "region": "middle_east",
+      "country": "PK",
+      "url": "https://www.dawn.com/news/2049174/govt-says-8-including-3-foreigners-martyred-in-terrorist-attack-on-reko-diq-camp-as-rescue-operation-concludes"
+     },
+     {
+      "name": "Euronews",
+      "region": "western",
+      "country": "EU",
+      "url": "https://www.euronews.com/2026/12/05/attack-on-canadian-operated-mining-project-in-pakistan-kills-five"
+     }
+    ],
+    "full_analysis_url": "https://bbnss.github.io/parallax/archive/full/4641.json",
+    "languages": [
+     "en",
+     "it",
+     "es",
+     "de",
+     "fr"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-05-from-signalgate-to-white-house-press-secretary-who-is-trump",
+   "url": "https://bbnss.github.io/parallax/#/s/2026-12-05-from-signalgate-to-white-house-press-secretary-who-is-trump",
+   "title": "Donald Trump appoints former UN ambassador Mike Waltz as the new White House press secretary.",
+   "content_text": "President Donald Trump appointed former UN Ambassador Mike Waltz as the new White House press secretary, effective January 1. While both Western and Russian outlets report the appointment as fact, they differ significantly in their framing of the news. Western media focuses on the \"Signalgate\" controversy and questions regarding Waltz's suitability for the role. In contrast, Russian coverage presents the move as a routine administrative reshuffle, omitting the specific controversies highlighted by Western sources.",
+   "summary": "President Donald Trump appointed former UN Ambassador Mike Waltz as the new White House press secretary, effective January 1. While both Western and Russian outlets report the appointment as fact, they differ significantly in their framing of the news. Western media focuses on the \"Signalgate\" controversy and questions regarding Waltz's suitability for the role. In contrast, Russian coverage presents the move as a routine administrative reshuffle, omitting the specific controversies highlighted by Western sources.",
+   "date_published": "2026-12-06T02:54:16+00:00",
    "tags": [
     "eastern",
     "middle_east",
@@ -22,7 +125,7 @@
     "tier-A"
    ],
    "_parallax": {
-    "cluster_id": 4625,
+    "cluster_id": 4646,
     "event_date": "2026-12-05",
     "tier": "A",
     "tier_label": "Confirmed globally",
@@ -33,417 +136,64 @@
      "western"
     ],
     "article_count": 9,
-    "source_count": 8,
-    "sources": [
-     {
-      "name": "Al Jazeera",
-      "region": "middle_east",
-      "country": "QA",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss"
-     },
-     {
-      "name": "BBC World",
-      "region": "western",
-      "country": "UK",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "France 24",
-      "region": "western",
-      "country": "FR",
-      "url": "https://www.france24.com/en/americas/20261204-ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-over-classified-diaries"
-     },
-     {
-      "name": "Il Post",
-      "region": "western",
-      "country": "IT",
-      "url": "https://www.ilpost.it/2026/12/04/stati-uniti-john-bolton-condannato-informazioni-riservate/"
-     },
-     {
-      "name": "ANSA Mondo",
-      "region": "western",
-      "country": "IT",
-      "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/04/ex-consigliere-alla-sicurezza-di-trump-condannato-a-6-mesi-di-carcere_80497332-fceb-4295-aad4-4e416d0b31d0.html"
-     },
-     {
-      "name": "Channel News Asia",
-      "region": "eastern",
-      "country": "SG",
-      "url": "https://www.channelnewsasia.com/world/john-bolton-jail-classified-documents-6605906"
-     },
-     {
-      "name": "TASS",
-      "region": "russia",
-      "country": "RU",
-      "url": "https://tass.com/world/2229977"
-     },
-     {
-      "name": "RT",
-      "region": "russia",
-      "country": "RU",
-      "url": "https://rt-english.com/news/649709-us-bolton-prison-trump/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
-     }
-    ],
-    "full_analysis_url": "https://bbnss.github.io/parallax/archive/full/4625.json",
-    "languages": [
-     "en",
-     "it",
-     "es",
-     "de",
-     "fr"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-05-saudi-led-coalition-says-houthi-missile-fired-towards-riyadh",
-   "url": "https://bbnss.github.io/parallax/#/s/2026-12-05-saudi-led-coalition-says-houthi-missile-fired-towards-riyadh",
-   "title": "Saudi-led coalition intercepts a Houthi ballistic missile launched toward the Riyadh region.",
-   "content_text": "On December 5, 2026, a Saudi-led coalition successfully intercepted a Houthi-launched ballistic missile targeting the Riyadh region. While all sources confirm the interception, coverage differs in the depth of context provided regarding the conflict's motives. Middle Eastern outlets frame the event as a specific act of defensive necessity against civilian infrastructure, whereas Russian state media provides a more streamlined report of the military action without the same level of local detail.",
-   "summary": "On December 5, 2026, a Saudi-led coalition successfully intercepted a Houthi-launched ballistic missile targeting the Riyadh region. While all sources confirm the interception, coverage differs in the depth of context provided regarding the conflict's motives. Middle Eastern outlets frame the event as a specific act of defensive necessity against civilian infrastructure, whereas Russian state media provides a more streamlined report of the military action without the same level of local detail.",
-   "date_published": "2026-12-05T03:10:22+00:00",
-   "tags": [
-    "eastern",
-    "middle_east",
-    "russia",
-    "tier-B"
-   ],
-   "_parallax": {
-    "cluster_id": 4624,
-    "event_date": "2026-12-05",
-    "tier": "B",
-    "tier_label": "Cross-bloc coverage",
-    "regions": [
-     "eastern",
-     "middle_east",
-     "russia"
-    ],
-    "article_count": 4,
-    "source_count": 3,
-    "sources": [
-     {
-      "name": "Middle East Eye",
-      "region": "middle_east",
-      "country": "UK",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-says-it-destroyed-missile-launched-houthis-towards-riyadh"
-     },
-     {
-      "name": "CGTN",
-      "region": "eastern",
-      "country": "CN",
-      "url": "https://news.cgtn.com/news/2026-12-04/Houthis-claim-attacks-on-Saudi-targets-draw-Arab-League-condemnation-1SAICXNcGs0/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
-     },
-     {
-      "name": "TASS",
-      "region": "russia",
-      "country": "RU",
-      "url": "https://tass.com/world/2230011"
-     }
-    ],
-    "full_analysis_url": "https://bbnss.github.io/parallax/archive/full/4624.json",
-    "languages": [
-     "en",
-     "it",
-     "es",
-     "de",
-     "fr"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-05-crude-forgery-russia-summons-uk-french-ambassadors-over-fak",
-   "url": "https://bbnss.github.io/parallax/#/s/2026-12-05-crude-forgery-russia-summons-uk-french-ambassadors-over-fak",
-   "title": "Russia summons UK and French ambassadors over the authenticity of a Macron-Burnham call transcript.",
-   "content_text": "Russia summoned the French and British ambassadors on December 5, 2026, following the circulation of a transcript allegedly detailing a call between President Macron and Prime Minister Burnham regarding the Ukraine conflict. Western outlets frame the transcript as a \"crude forgery\" and a propaganda tactic used to derail peace negotiations. In contrast, Eastern and Russian sources report the event with more neutral language or present the transcript as a credible revelation of Western military strategy.",
-   "summary": "Russia summoned the French and British ambassadors on December 5, 2026, following the circulation of a transcript allegedly detailing a call between President Macron and Prime Minister Burnham regarding the Ukraine conflict. Western outlets frame the transcript as a \"crude forgery\" and a propaganda tactic used to derail peace negotiations. In contrast, Eastern and Russian sources report the event with more neutral language or present the transcript as a credible revelation of Western military strategy.",
-   "date_published": "2026-12-05T03:08:56+00:00",
-   "tags": [
-    "eastern",
-    "russia",
-    "western",
-    "tier-A"
-   ],
-   "_parallax": {
-    "cluster_id": 4623,
-    "event_date": "2026-12-05",
-    "tier": "A",
-    "tier_label": "Confirmed globally",
-    "regions": [
-     "eastern",
-     "russia",
-     "western"
-    ],
-    "article_count": 11,
-    "source_count": 8,
-    "sources": [
-     {
-      "name": "France 24",
-      "region": "western",
-      "country": "FR",
-      "url": "https://www.france24.com/en/video/20261204-russia-summons-uk-and-french-ambassadors-over-alleged-macron-burnham-transcript-branded-as-fake"
-     },
-     {
-      "name": "TASS",
-      "region": "russia",
-      "country": "RU",
-      "url": "https://tass.com/politics/2229335"
-     },
-     {
-      "name": "BBC World",
-      "region": "western",
-      "country": "UK",
-      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Il Post",
-      "region": "western",
-      "country": "IT",
-      "url": "https://www.ilpost.it/2026/12/04/propaganda-russia-macron-burnham-telefonata/"
-     },
-     {
-      "name": "ANSA Mondo",
-      "region": "western",
-      "country": "IT",
-      "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/04/ue-da-mosca-chiara-mossa-di-propaganda-sulla-call-macron-burnham_a20c7d57-7486-445a-a236-451d49d1aa5c.html"
-     },
-     {
-      "name": "CGTN",
-      "region": "eastern",
-      "country": "CN",
-      "url": "https://news.cgtn.com/news/2026-12-04/Russia-summons-UK-French-ambassadors-over-purported-phone-transcript-1SAJ25UOQ8M/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
-     },
-     {
-      "name": "Channel News Asia",
-      "region": "eastern",
-      "country": "SG",
-      "url": "https://www.channelnewsasia.com/world/france-britain-accuse-russia-stooping-new-low-over-fake-transcript-6606011"
-     },
-     {
-      "name": "RT",
-      "region": "russia",
-      "country": "RU",
-      "url": "https://rt-english.com/news/649702-rt-top-stories-burnham-macron-ukraine/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
-     }
-    ],
-    "full_analysis_url": "https://bbnss.github.io/parallax/archive/full/4623.json",
-    "languages": [
-     "en",
-     "it",
-     "es",
-     "de",
-     "fr"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-05-trump-defends-jensen-huang-day-after-nvidia-ceo-s-grilling-i",
-   "url": "https://bbnss.github.io/parallax/#/s/2026-12-05-trump-defends-jensen-huang-day-after-nvidia-ceo-s-grilling-i",
-   "title": "Donald Trump defends Nvidia CEO Jensen Huang following his questioning by members of Congress.",
-   "content_text": "Nvidia CEO Jensen Huang testified before the U.S. Congress regarding the smuggling of advanced AI chips into China and his ties to investigated entities. While both regions report on the testimony and Donald Trump’s subsequent defense of Huang, they differ in framing. Western outlets focus on the personal drama and political risks of the \"smuggling\" scandal, whereas Eastern outlets emphasize Huang’s corporate compliance and the resulting internal rifts within the Republican party.",
-   "summary": "Nvidia CEO Jensen Huang testified before the U.S. Congress regarding the smuggling of advanced AI chips into China and his ties to investigated entities. While both regions report on the testimony and Donald Trump’s subsequent defense of Huang, they differ in framing. Western outlets focus on the personal drama and political risks of the \"smuggling\" scandal, whereas Eastern outlets emphasize Huang’s corporate compliance and the resulting internal rifts within the Republican party.",
-   "date_published": "2026-12-05T03:06:53+00:00",
-   "tags": [
-    "eastern",
-    "western",
-    "tier-C"
-   ],
-   "_parallax": {
-    "cluster_id": 4622,
-    "event_date": "2026-12-05",
-    "tier": "C",
-    "tier_label": "Partial coverage",
-    "regions": [
-     "eastern",
-     "western"
-    ],
-    "article_count": 8,
-    "source_count": 5,
+    "source_count": 9,
     "sources": [
      {
       "name": "BBC World",
       "region": "western",
       "country": "UK",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss"
      },
-     {
-      "name": "NPR World",
-      "region": "western",
-      "country": "US",
-      "url": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war"
-     },
-     {
-      "name": "CGTN",
-      "region": "eastern",
-      "country": "CN",
-      "url": "https://news.cgtn.com/news/2026-12-04/Nvidia-CEO-stresses-company-s-full-compliance-with-US-policy-1SAQZbSVPFe/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
-     },
-     {
-      "name": "Channel News Asia",
-      "region": "eastern",
-      "country": "SG",
-      "url": "https://www.channelnewsasia.com/world/jensen-huang-nvidia-trump-republicans-6606226"
-     },
-     {
-      "name": "Euronews",
-      "region": "western",
-      "country": "EU",
-      "url": "https://www.euronews.com/2026/12/04/trump-says-he-does-not-want-to-lose-nvidia-ceo-jensen-huang"
-     }
-    ],
-    "full_analysis_url": "https://bbnss.github.io/parallax/archive/full/4622.json",
-    "languages": [
-     "en",
-     "it",
-     "es",
-     "de",
-     "fr"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-05-us-f-16-fighter-jet-goes-down-near-strait-of-hormuz",
-   "url": "https://bbnss.github.io/parallax/#/s/2026-12-05-us-f-16-fighter-jet-goes-down-near-strait-of-hormuz",
-   "title": "US F-16 fighter jet crashes near the Strait of Hormuz with pilot rescued by drone boat.",
-   "content_text": "On December 5, 2026, a U.S. F-16 fighter jet crashed near the Strait of Hormuz, and the pilot was rescued by an unmanned surface vessel. While all regions confirm the crash and the successful rescue, coverage diverges on the cause of the incident. Western outlets frame the event as a technical investigation with an emphasis on operational risks, whereas Middle Eastern sources frame it as a direct result of active warfare, highlighting potential Iranian missile involvement.",
-   "summary": "On December 5, 2026, a U.S. F-16 fighter jet crashed near the Strait of Hormuz, and the pilot was rescued by an unmanned surface vessel. While all regions confirm the crash and the successful rescue, coverage diverges on the cause of the incident. Western outlets frame the event as a technical investigation with an emphasis on operational risks, whereas Middle Eastern sources frame it as a direct result of active warfare, highlighting potential Iranian missile involvement.",
-   "date_published": "2026-12-05T03:05:14+00:00",
-   "tags": [
-    "eastern",
-    "middle_east",
-    "russia",
-    "western",
-    "tier-A"
-   ],
-   "_parallax": {
-    "cluster_id": 4620,
-    "event_date": "2026-12-05",
-    "tier": "A",
-    "tier_label": "Confirmed globally",
-    "regions": [
-     "eastern",
-     "middle_east",
-     "russia",
-     "western"
-    ],
-    "article_count": 7,
-    "source_count": 6,
-    "sources": [
      {
       "name": "DW News",
       "region": "western",
       "country": "DE",
-      "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-world-4025-xml-mrss"
+      "url": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-world-4025-xml-mrss"
      },
-     {
-      "name": "ANSA Mondo",
-      "region": "western",
-      "country": "IT",
-      "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/05/caccia-f-16-usa-precipita-vicino-a-hormuz-pilota-salvato-da-nave-drone-americana_412cf30f-a4ea-4de9-85f6-42e76f5c6dd3.html"
-     },
-     {
-      "name": "Times of India",
-      "region": "eastern",
-      "country": "IN",
-      "url": "https://timesofindia.indiatimes.com/world/middle-east/watch-fireball-in-sky-as-us-f-16-jet-crashes-over-hormuz-trump-confirms/articleshow/136468679.cms"
-     },
-     {
-      "name": "Al Jazeera",
-      "region": "middle_east",
-      "country": "QA",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss"
-     },
-     {
-      "name": "Middle East Eye",
-      "region": "middle_east",
-      "country": "UK",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-f-16-pilot-great-shape-pentagon-believes-iranian-missile"
-     },
-     {
-      "name": "TASS",
-      "region": "russia",
-      "country": "RU",
-      "url": "https://tass.com/emergencies/2229999"
-     }
-    ],
-    "full_analysis_url": "https://bbnss.github.io/parallax/archive/full/4620.json",
-    "languages": [
-     "en",
-     "it",
-     "es",
-     "de",
-     "fr"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-02-north-korea-s-kim-meets-xi-on-china-state-visit",
-   "url": "https://bbnss.github.io/parallax/#/s/2026-12-02-north-korea-s-kim-meets-xi-on-china-state-visit",
-   "title": "North Korean Leader Kim Jong-un Conducts State Visit to Beijing to Meet with Xi Jinping",
-   "content_text": "North Korean leader Kim Jong-un conducted a state visit to Beijing on December 2, 2026, to meet with Chinese President Xi Jinping for high-level talks. Western outlets frame the visit as a response to failed Western diplomacy and a significant shift in South Korean regional dynamics. Conversely, Russian reporting emphasizes the proactive nature of the Sino-Korean alliance and the commitment to regional stability. Both regions agree on the meeting's historical significance but differ on its primary geopolitical motivations.",
-   "summary": "North Korean leader Kim Jong-un conducted a state visit to Beijing on December 2, 2026, to meet with Chinese President Xi Jinping for high-level talks. Western outlets frame the visit as a response to failed Western diplomacy and a significant shift in South Korean regional dynamics. Conversely, Russian reporting emphasizes the proactive nature of the Sino-Korean alliance and the commitment to regional stability. Both regions agree on the meeting's historical significance but differ on its primary geopolitical motivations.",
-   "date_published": "2026-12-02T03:03:57+00:00",
-   "tags": [
-    "eastern",
-    "russia",
-    "western",
-    "tier-A"
-   ],
-   "_parallax": {
-    "cluster_id": 4569,
-    "event_date": "2026-12-02",
-    "tier": "A",
-    "tier_label": "Confirmed globally",
-    "regions": [
-     "eastern",
-     "russia",
-     "western"
-    ],
-    "article_count": 8,
-    "source_count": 7,
-    "sources": [
      {
       "name": "France 24",
       "region": "western",
       "country": "FR",
-      "url": "https://www.france24.com/en/video/20261201-north-korea-s-kim-meets-xi-on-china-state-visit"
+      "url": "https://www.france24.com/en/trump-picks-waltz-as-press-secretary-despite-signal-chat-scandal"
      },
      {
       "name": "Il Post",
       "region": "western",
       "country": "IT",
-      "url": "https://www.ilpost.it/2026/12/01/visita-cina-kim-treno/"
+      "url": "https://www.ilpost.it/2026/12/05/michael-waltz-portavoce-casa-bianca/"
      },
      {
       "name": "ANSA Mondo",
       "region": "western",
       "country": "IT",
-      "url": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/01/xi-accoglie-kim-a-pechino-cerimonia-alla-grande-sala-del-popolo_1f25ca14-8f3a-4b87-8743-f4a81b660df2.html"
+      "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/05/trump-nomina-mike-waltz-nuovo-portavoce-della-casa-bianca_332c872e-4294-4f8c-a756-6d99a8feddc6.html"
      },
      {
-      "name": "CGTN",
+      "name": "Channel News Asia",
       "region": "eastern",
-      "country": "CN",
-      "url": "https://news.cgtn.com/news/2026-11-30/China-outlines-arrangements-for-DPRK-leader-s-upcoming-state-visit-1SuKHgLI8bC/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
+      "country": "SG",
+      "url": "https://www.channelnewsasia.com/world/trump-appoints-mike-waltz-un-ambassador-white-house-press-secretary-6606581"
+     },
+     {
+      "name": "Al Jazeera",
+      "region": "middle_east",
+      "country": "QA",
+      "url": "https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary?traffic_source=rss"
      },
      {
       "name": "RT",
       "region": "russia",
       "country": "RU",
-      "url": "https://rt-english.com/news/649571-north-korea-kim-state-visit-china/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
-     },
-     {
-      "name": "El Pais English",
-      "region": "western",
-      "country": "ES",
-      "url": "https://english.elpais.com/international/2026-12-01/xi-jinping-welcomes-kim-jong-un-in-beijing-for-the-first-state-visit-by-a-north-korean-leader-in-44-years.html"
+      "url": "https://rt-english.com/news/649713-mike-waltz-press-secretary-wh/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
      },
      {
       "name": "Euronews",
       "region": "western",
       "country": "EU",
-      "url": "https://www.euronews.com/2026/12/01/north-koreas-leader-kim-jong-un-arrives-in-beijing-for-historic-state-visit"
+      "url": "https://www.euronews.com/2026/12/05/trump-names-mike-waltz-as-new-white-house-press-secretary"
      }
     ],
-    "full_analysis_url": "https://bbnss.github.io/parallax/archive/full/4569.json",
+    "full_analysis_url": "https://bbnss.github.io/parallax/archive/full/4646.json",
     "languages": [
      "en",
      "it",
