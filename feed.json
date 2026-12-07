@@ -5,102 +5,80 @@
  "feed_url": "https://bbnss.github.io/parallax/feed.json",
  "description": "Same event, different vantage points. Geopolitical news compared across Western, Eastern, Middle Eastern and Russian outlets.",
  "language": "en",
- "_generated_at": "2026-12-06T03:44:58Z",
+ "_generated_at": "2026-12-07T03:44:24Z",
  "items": [
   {
-   "id": "2026-12-06-three-foreigners-among-eight-killed-in-militant-attack-on-pa",
-   "url": "https://bbnss.github.io/parallax/#/s/2026-12-06-three-foreigners-among-eight-killed-in-militant-attack-on-pa",
-   "title": "Eight people, including three foreign nationals, killed in militant attack on a Pakistani mine",
-   "content_text": "On December 5, 2026, a militant group attacked the Reko Diq mining project in Pakistan, killing eight people, including three foreign nationals from Australia and South Africa. Western outlets frame the incident as a threat to international safety and global investment, emphasizing the vulnerability of foreign workers at a Canadian-operated site. Conversely, Middle Eastern and regional sources frame the event as a strike against national sovereignty, highlighting the role of the Pakistani military and the militants' intent to hinder regional economic progress.",
-   "summary": "On December 5, 2026, a militant group attacked the Reko Diq mining project in Pakistan, killing eight people, including three foreign nationals from Australia and South Africa. Western outlets frame the incident as a threat to international safety and global investment, emphasizing the vulnerability of foreign workers at a Canadian-operated site. Conversely, Middle Eastern and regional sources frame the event as a strike against national sovereignty, highlighting the role of the Pakistani military and the militants' intent to hinder regional economic progress.",
-   "date_published": "2026-12-06T02:50:07+00:00",
+   "id": "2026-12-07-yemen-s-houthis-threaten-skyscraper-aramco-site-in-saudi-cap",
+   "url": "https://bbnss.github.io/parallax/#/s/2026-12-07-yemen-s-houthis-threaten-skyscraper-aramco-site-in-saudi-cap",
+   "title": "Houthi drone strikes a skyscraper in Riyadh and is reported as intercepted by defenses.",
+   "content_text": "On December 7, 2026, Houthi rebels claimed responsibility for a drone strike on Riyadh's Al Faisaliah Tower, which resulted in no injuries and only minor damage. While all regions confirmed the strike and the lack of casualties, coverage diverged on the tactical narrative. Western outlets framed the event as a significant threat to regional infrastructure and maritime safety, whereas Middle Eastern sources emphasized the success of Saudi air defenses in intercepting the drones.",
+   "summary": "On December 7, 2026, Houthi rebels claimed responsibility for a drone strike on Riyadh's Al Faisaliah Tower, which resulted in no injuries and only minor damage. While all regions confirmed the strike and the lack of casualties, coverage diverged on the tactical narrative. Western outlets framed the event as a significant threat to regional infrastructure and maritime safety, whereas Middle Eastern sources emphasized the success of Saudi air defenses in intercepting the drones.",
+   "date_published": "2026-12-07T02:55:12+00:00",
    "tags": [
     "eastern",
     "middle_east",
+    "russia",
     "western",
     "tier-A"
    ],
    "_parallax": {
-    "cluster_id": 4641,
-    "event_date": "2026-12-06",
+    "cluster_id": 4659,
+    "event_date": "2026-12-07",
     "tier": "A",
     "tier_label": "Confirmed globally",
     "regions": [
      "eastern",
      "middle_east",
+     "russia",
      "western"
     ],
     "article_count": 12,
-    "source_count": 11,
+    "source_count": 7,
     "sources": [
-     {
-      "name": "BBC World",
-      "region": "western",
-      "country": "UK",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "DW News",
-      "region": "western",
-      "country": "DE",
-      "url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-world-4025-xml-mrss"
-     },
-     {
-      "name": "France 24",
-      "region": "western",
-      "country": "FR",
-      "url": "https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage"
-     },
-     {
-      "name": "NPR World",
-      "region": "western",
-      "country": "US",
-      "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage"
-     },
-     {
-      "name": "Il Post",
-      "region": "western",
-      "country": "IT",
-      "url": "https://www.ilpost.it/2026/12/05/pakistan-attacco-armato-miniera-belucistan-separatisti/"
-     },
-     {
-      "name": "ANSA Mondo",
-      "region": "western",
-      "country": "IT",
-      "url": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/05/pakistan-8-ostaggi-uccisi-dopo-attacco-a-miniera-morti-pure-7-miliziani_0da21cc8-7c2c-4fc4-9037-7013710ac5eb.html"
-     },
      {
       "name": "Channel News Asia",
       "region": "eastern",
       "country": "SG",
-      "url": "https://www.channelnewsasia.com/asia/pakistan-mine-attack-hostages-australia-6606631"
-     },
-     {
-      "name": "Al Jazeera",
-      "region": "middle_east",
-      "country": "QA",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss"
+      "url": "https://www.channelnewsasia.com/world/saudi-arabia-houthi-strike-skyscraper-riyadh-6608086"
      },
      {
       "name": "Middle East Eye",
       "region": "middle_east",
       "country": "UK",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-south-africans-australian-among-eight-civilians-killed-pakistan-mine"
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-houthi-drone-headed-towards-riyadh-intercepted"
      },
      {
-      "name": "Dawn",
-      "region": "middle_east",
-      "country": "PK",
-      "url": "https://www.dawn.com/news/2049174/govt-says-8-including-3-foreigners-martyred-in-terrorist-attack-on-reko-diq-camp-as-rescue-operation-concludes"
-     },
-     {
-      "name": "Euronews",
+      "name": "France 24",
       "region": "western",
-      "country": "EU",
-      "url": "https://www.euronews.com/2026/12/05/attack-on-canadian-operated-mining-project-in-pakistan-kills-five"
+      "country": "FR",
+      "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike"
+     },
+     {
+      "name": "NPR World",
+      "region": "western",
+      "country": "US",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
+     },
+     {
+      "name": "Al Jazeera",
+      "region": "middle_east",
+      "country": "QA",
+      "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss"
+     },
+     {
+      "name": "TASS",
+      "region": "russia",
+      "country": "RU",
+      "url": "https://tass.com/world/2230453"
+     },
+     {
+      "name": "RT",
+      "region": "russia",
+      "country": "RU",
+      "url": "https://rt-english.com/news/649755-houthi-drone-hits-saudi-skyscraper/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
      }
     ],
-    "full_analysis_url": "https://bbnss.github.io/parallax/archive/full/4641.json",
+    "full_analysis_url": "https://bbnss.github.io/parallax/archive/full/4659.json",
     "languages": [
      "en",
      "it",
@@ -111,12 +89,12 @@
    }
   },
   {
-   "id": "2026-12-05-from-signalgate-to-white-house-press-secretary-who-is-trump",
-   "url": "https://bbnss.github.io/parallax/#/s/2026-12-05-from-signalgate-to-white-house-press-secretary-who-is-trump",
-   "title": "Donald Trump appoints former UN ambassador Mike Waltz as the new White House press secretary.",
-   "content_text": "President Donald Trump appointed former UN Ambassador Mike Waltz as the new White House press secretary, effective January 1. While both Western and Russian outlets report the appointment as fact, they differ significantly in their framing of the news. Western media focuses on the \"Signalgate\" controversy and questions regarding Waltz's suitability for the role. In contrast, Russian coverage presents the move as a routine administrative reshuffle, omitting the specific controversies highlighted by Western sources.",
-   "summary": "President Donald Trump appointed former UN Ambassador Mike Waltz as the new White House press secretary, effective January 1. While both Western and Russian outlets report the appointment as fact, they differ significantly in their framing of the news. Western media focuses on the \"Signalgate\" controversy and questions regarding Waltz's suitability for the role. In contrast, Russian coverage presents the move as a routine administrative reshuffle, omitting the specific controversies highlighted by Western sources.",
-   "date_published": "2026-12-06T02:54:16+00:00",
+   "id": "2026-12-07-eisenkot-says-he-s-ready-to-form-israeli-government",
+   "url": "https://bbnss.github.io/parallax/#/s/2026-12-07-eisenkot-says-he-s-ready-to-form-israeli-government",
+   "title": "Gadi Eisenkot announces he has secured enough votes to form a new Israeli government.",
+   "content_text": "A comparative analysis of how Western, Eastern, Middle Eastern, and Russian media interpret the rise of Gadi Eisenkot.",
+   "summary": "A comparative analysis of how Western, Eastern, Middle Eastern, and Russian media interpret the rise of Gadi Eisenkot.",
+   "date_published": "2026-12-07T02:52:59+00:00",
    "tags": [
     "eastern",
     "middle_east",
@@ -125,8 +103,8 @@
     "tier-A"
    ],
    "_parallax": {
-    "cluster_id": 4646,
-    "event_date": "2026-12-05",
+    "cluster_id": 4655,
+    "event_date": "2026-12-07",
     "tier": "A",
     "tier_label": "Confirmed globally",
     "regions": [
@@ -135,65 +113,65 @@
      "russia",
      "western"
     ],
-    "article_count": 9,
+    "article_count": 15,
     "source_count": 9,
     "sources": [
      {
       "name": "BBC World",
       "region": "western",
       "country": "UK",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "DW News",
-      "region": "western",
-      "country": "DE",
-      "url": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-world-4025-xml-mrss"
+      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
      },
      {
       "name": "France 24",
       "region": "western",
       "country": "FR",
-      "url": "https://www.france24.com/en/trump-picks-waltz-as-press-secretary-despite-signal-chat-scandal"
+      "url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu"
      },
      {
-      "name": "Il Post",
+      "name": "NPR World",
       "region": "western",
-      "country": "IT",
-      "url": "https://www.ilpost.it/2026/12/05/michael-waltz-portavoce-casa-bianca/"
+      "country": "US",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot"
      },
      {
-      "name": "ANSA Mondo",
-      "region": "western",
-      "country": "IT",
-      "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/05/trump-nomina-mike-waltz-nuovo-portavoce-della-casa-bianca_332c872e-4294-4f8c-a756-6d99a8feddc6.html"
+      "name": "Times of India",
+      "region": "eastern",
+      "country": "IN",
+      "url": "https://timesofindia.indiatimes.com/world/middle-east/honoured-to-inform-you-eisenkot-informs-israeli-president-herzog-he-has-formed-government-sets-stage-for-netanyahus-exit/articleshow/136508849.cms"
      },
      {
       "name": "Channel News Asia",
       "region": "eastern",
       "country": "SG",
-      "url": "https://www.channelnewsasia.com/world/trump-appoints-mike-waltz-un-ambassador-white-house-press-secretary-6606581"
+      "url": "https://www.channelnewsasia.com/world/gadi-eisonkot-new-government-unseat-netanyahu-6608166"
      },
      {
       "name": "Al Jazeera",
       "region": "middle_east",
       "country": "QA",
-      "url": "https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary?traffic_source=rss"
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss"
+     },
+     {
+      "name": "Middle East Eye",
+      "region": "middle_east",
+      "country": "UK",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-opposition-leader-eisenkot-announces-new-government"
      },
      {
       "name": "RT",
       "region": "russia",
       "country": "RU",
-      "url": "https://rt-english.com/news/649713-mike-waltz-press-secretary-wh/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+      "url": "https://rt-english.com/news/649756-eisenkot-forms-government-replace-netanyahu/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
      },
      {
       "name": "Euronews",
       "region": "western",
       "country": "EU",
-      "url": "https://www.euronews.com/2026/12/05/trump-names-mike-waltz-as-new-white-house-press-secretary"
+      "url": "https://www.euronews.com/2026/12/06/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-a-minority-government"
      }
     ],
-    "full_analysis_url": "https://bbnss.github.io/parallax/archive/full/4646.json",
+    "full_analysis_url": "https://bbnss.github.io/parallax/archive/full/4655.json",
     "languages": [
      "en",
      "it",
