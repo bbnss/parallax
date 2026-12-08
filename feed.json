@@ -5,173 +5,60 @@
  "feed_url": "https://bbnss.github.io/parallax/feed.json",
  "description": "Same event, different vantage points. Geopolitical news compared across Western, Eastern, Middle Eastern and Russian outlets.",
  "language": "en",
- "_generated_at": "2026-12-07T03:44:24Z",
+ "_generated_at": "2026-12-08T03:38:42Z",
  "items": [
   {
-   "id": "2026-12-07-yemen-s-houthis-threaten-skyscraper-aramco-site-in-saudi-cap",
-   "url": "https://bbnss.github.io/parallax/#/s/2026-12-07-yemen-s-houthis-threaten-skyscraper-aramco-site-in-saudi-cap",
-   "title": "Houthi drone strikes a skyscraper in Riyadh and is reported as intercepted by defenses.",
-   "content_text": "On December 7, 2026, Houthi rebels claimed responsibility for a drone strike on Riyadh's Al Faisaliah Tower, which resulted in no injuries and only minor damage. While all regions confirmed the strike and the lack of casualties, coverage diverged on the tactical narrative. Western outlets framed the event as a significant threat to regional infrastructure and maritime safety, whereas Middle Eastern sources emphasized the success of Saudi air defenses in intercepting the drones.",
-   "summary": "On December 7, 2026, Houthi rebels claimed responsibility for a drone strike on Riyadh's Al Faisaliah Tower, which resulted in no injuries and only minor damage. While all regions confirmed the strike and the lack of casualties, coverage diverged on the tactical narrative. Western outlets framed the event as a significant threat to regional infrastructure and maritime safety, whereas Middle Eastern sources emphasized the success of Saudi air defenses in intercepting the drones.",
-   "date_published": "2026-12-07T02:55:12+00:00",
+   "id": "2026-12-07-hezbollah-supporters-block-beirut-airport-route-amid-governm",
+   "url": "https://bbnss.github.io/parallax/#/s/2026-12-07-hezbollah-supporters-block-beirut-airport-route-amid-governm",
+   "title": "Pro-Hezbollah supporters block roads and protest near Beirut airport amid tensions with the government.",
+   "content_text": "On December 7, 2026, pro-Hezbollah supporters blocked roads near Beirut’s international airport following the government's decision to refer a case involving seized explosives to the Judicial Council. While all sources confirm the physical blockades and clashes with security forces, coverage differs on the underlying motives. Western outlets frame the event as a domestic security crisis and a challenge to state authority, whereas Russian media frames the protests as a justified act of resistance against external aggression.",
+   "summary": "On December 7, 2026, pro-Hezbollah supporters blocked roads near Beirut’s international airport following the government's decision to refer a case involving seized explosives to the Judicial Council. While all sources confirm the physical blockades and clashes with security forces, coverage differs on the underlying motives. Western outlets frame the event as a domestic security crisis and a challenge to state authority, whereas Russian media frames the protests as a justified act of resistance against external aggression.",
+   "date_published": "2026-12-08T02:57:34+00:00",
    "tags": [
-    "eastern",
     "middle_east",
     "russia",
     "western",
-    "tier-A"
+    "tier-B"
    ],
    "_parallax": {
-    "cluster_id": 4659,
+    "cluster_id": 4681,
     "event_date": "2026-12-07",
-    "tier": "A",
-    "tier_label": "Confirmed globally",
+    "tier": "B",
+    "tier_label": "Cross-bloc coverage",
     "regions": [
-     "eastern",
      "middle_east",
      "russia",
      "western"
     ],
-    "article_count": 12,
-    "source_count": 7,
+    "article_count": 5,
+    "source_count": 4,
     "sources": [
-     {
-      "name": "Channel News Asia",
-      "region": "eastern",
-      "country": "SG",
-      "url": "https://www.channelnewsasia.com/world/saudi-arabia-houthi-strike-skyscraper-riyadh-6608086"
-     },
-     {
-      "name": "Middle East Eye",
-      "region": "middle_east",
-      "country": "UK",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-houthi-drone-headed-towards-riyadh-intercepted"
-     },
      {
       "name": "France 24",
       "region": "western",
       "country": "FR",
-      "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike"
-     },
-     {
-      "name": "NPR World",
-      "region": "western",
-      "country": "US",
-      "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
+      "url": "https://www.france24.com/en/middle-east/20261206-hezbollah-supporters-block-beirut-airport-route-amid-government-clashes"
      },
      {
       "name": "Al Jazeera",
       "region": "middle_east",
       "country": "QA",
-      "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss"
-     },
-     {
-      "name": "TASS",
-      "region": "russia",
-      "country": "RU",
-      "url": "https://tass.com/world/2230453"
+      "url": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss"
      },
      {
       "name": "RT",
       "region": "russia",
       "country": "RU",
-      "url": "https://rt-english.com/news/649755-houthi-drone-hits-saudi-skyscraper/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
-     }
-    ],
-    "full_analysis_url": "https://bbnss.github.io/parallax/archive/full/4659.json",
-    "languages": [
-     "en",
-     "it",
-     "es",
-     "de",
-     "fr"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-07-eisenkot-says-he-s-ready-to-form-israeli-government",
-   "url": "https://bbnss.github.io/parallax/#/s/2026-12-07-eisenkot-says-he-s-ready-to-form-israeli-government",
-   "title": "Gadi Eisenkot announces he has secured enough votes to form a new Israeli government.",
-   "content_text": "A comparative analysis of how Western, Eastern, Middle Eastern, and Russian media interpret the rise of Gadi Eisenkot.",
-   "summary": "A comparative analysis of how Western, Eastern, Middle Eastern, and Russian media interpret the rise of Gadi Eisenkot.",
-   "date_published": "2026-12-07T02:52:59+00:00",
-   "tags": [
-    "eastern",
-    "middle_east",
-    "russia",
-    "western",
-    "tier-A"
-   ],
-   "_parallax": {
-    "cluster_id": 4655,
-    "event_date": "2026-12-07",
-    "tier": "A",
-    "tier_label": "Confirmed globally",
-    "regions": [
-     "eastern",
-     "middle_east",
-     "russia",
-     "western"
-    ],
-    "article_count": 15,
-    "source_count": 9,
-    "sources": [
-     {
-      "name": "BBC World",
-      "region": "western",
-      "country": "UK",
-      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "France 24",
-      "region": "western",
-      "country": "FR",
-      "url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu"
-     },
-     {
-      "name": "NPR World",
-      "region": "western",
-      "country": "US",
-      "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot"
-     },
-     {
-      "name": "Times of India",
-      "region": "eastern",
-      "country": "IN",
-      "url": "https://timesofindia.indiatimes.com/world/middle-east/honoured-to-inform-you-eisenkot-informs-israeli-president-herzog-he-has-formed-government-sets-stage-for-netanyahus-exit/articleshow/136508849.cms"
-     },
-     {
-      "name": "Channel News Asia",
-      "region": "eastern",
-      "country": "SG",
-      "url": "https://www.channelnewsasia.com/world/gadi-eisonkot-new-government-unseat-netanyahu-6608166"
-     },
-     {
-      "name": "Al Jazeera",
-      "region": "middle_east",
-      "country": "QA",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss"
-     },
-     {
-      "name": "Middle East Eye",
-      "region": "middle_east",
-      "country": "UK",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-opposition-leader-eisenkot-announces-new-government"
-     },
-     {
-      "name": "RT",
-      "region": "russia",
-      "country": "RU",
-      "url": "https://rt-english.com/news/649756-eisenkot-forms-government-replace-netanyahu/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+      "url": "https://rt-english.com/news/649766-rt-hezbollah-protests-lebanon/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
      },
      {
       "name": "Euronews",
       "region": "western",
       "country": "EU",
-      "url": "https://www.euronews.com/2026/12/06/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-a-minority-government"
+      "url": "https://www.euronews.com/2026/12/07/hezbollah-supporters-block-beirut-roads-for-sixth-consecutive-day-amid-rising-tensions"
      }
     ],
-    "full_analysis_url": "https://bbnss.github.io/parallax/archive/full/4655.json",
+    "full_analysis_url": "https://bbnss.github.io/parallax/archive/full/4681.json",
     "languages": [
      "en",
      "it",
