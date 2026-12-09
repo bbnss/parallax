@@ -5,60 +5,356 @@
  "feed_url": "https://bbnss.github.io/parallax/feed.json",
  "description": "Same event, different vantage points. Geopolitical news compared across Western, Eastern, Middle Eastern and Russian outlets.",
  "language": "en",
- "_generated_at": "2026-12-08T03:38:42Z",
+ "_generated_at": "2026-12-09T04:02:56Z",
  "items": [
   {
-   "id": "2026-12-07-hezbollah-supporters-block-beirut-airport-route-amid-governm",
-   "url": "https://bbnss.github.io/parallax/#/s/2026-12-07-hezbollah-supporters-block-beirut-airport-route-amid-governm",
-   "title": "Pro-Hezbollah supporters block roads and protest near Beirut airport amid tensions with the government.",
-   "content_text": "On December 7, 2026, pro-Hezbollah supporters blocked roads near Beirut’s international airport following the government's decision to refer a case involving seized explosives to the Judicial Council. While all sources confirm the physical blockades and clashes with security forces, coverage differs on the underlying motives. Western outlets frame the event as a domestic security crisis and a challenge to state authority, whereas Russian media frames the protests as a justified act of resistance against external aggression.",
-   "summary": "On December 7, 2026, pro-Hezbollah supporters blocked roads near Beirut’s international airport following the government's decision to refer a case involving seized explosives to the Judicial Council. While all sources confirm the physical blockades and clashes with security forces, coverage differs on the underlying motives. Western outlets frame the event as a domestic security crisis and a challenge to state authority, whereas Russian media frames the protests as a justified act of resistance against external aggression.",
-   "date_published": "2026-12-08T02:57:34+00:00",
+   "id": "2026-12-09-pakistan-attacks-afghan-site-after-terror-attack-on-mine-pro",
+   "url": "https://bbnss.github.io/parallax/#/s/2026-12-09-pakistan-attacks-afghan-site-after-terror-attack-on-mine-pro",
+   "title": "Pakistan and Afghanistan exchange strikes following a deadly attack on a mining project.",
+   "content_text": "Pakistan and Afghanistan exchanged retaliatory airstrikes on December 8 and 9, 2026, following a deadly attack on a mining project in the Balochistan region. Western outlets frame the conflict as a localized counter-terrorism operation, emphasizing the destruction of infrastructure used for militant activities. In contrast, Russian reporting highlights the international dimensions of the conflict by specifically identifying the mining project as a Canadian venture and linking the event to global resource security.",
+   "summary": "Pakistan and Afghanistan exchanged retaliatory airstrikes on December 8 and 9, 2026, following a deadly attack on a mining project in the Balochistan region. Western outlets frame the conflict as a localized counter-terrorism operation, emphasizing the destruction of infrastructure used for militant activities. In contrast, Russian reporting highlights the international dimensions of the conflict by specifically identifying the mining project as a Canadian venture and linking the event to global resource security.",
+   "date_published": "2026-12-09T03:00:14+00:00",
    "tags": [
-    "middle_east",
+    "eastern",
     "russia",
     "western",
-    "tier-B"
+    "tier-A"
    ],
    "_parallax": {
-    "cluster_id": 4681,
-    "event_date": "2026-12-07",
-    "tier": "B",
-    "tier_label": "Cross-bloc coverage",
+    "cluster_id": 4697,
+    "event_date": "2026-12-09",
+    "tier": "A",
+    "tier_label": "Confirmed globally",
     "regions": [
-     "middle_east",
+     "eastern",
      "russia",
      "western"
     ],
     "article_count": 5,
-    "source_count": 4,
+    "source_count": 5,
     "sources": [
+     {
+      "name": "DW News",
+      "region": "western",
+      "country": "DE",
+      "url": "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-world-4025-xml-mrss"
+     },
      {
       "name": "France 24",
       "region": "western",
       "country": "FR",
-      "url": "https://www.france24.com/en/middle-east/20261206-hezbollah-supporters-block-beirut-airport-route-amid-government-clashes"
+      "url": "https://www.france24.com/en/middle-east/20261209-afghanistan-launches-retaliatory-strikes-on-pakistan-as-conflict-intensifies"
      },
      {
-      "name": "Al Jazeera",
-      "region": "middle_east",
-      "country": "QA",
-      "url": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss"
+      "name": "ANSA Mondo",
+      "region": "western",
+      "country": "IT",
+      "url": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/08/pakistan-conferma-attacco-in-afghanistan-e-dichiara-di-aver-ucciso-oltre-30-persone_231d5550-99cd-419a-896f-756cc52ee0b2.html"
+     },
+     {
+      "name": "Times of India",
+      "region": "eastern",
+      "country": "IN",
+      "url": "https://timesofindia.indiatimes.com/world/south-asia/afghanistan-claims-retaliatory-airstrikes-on-pakistan-after-deadly-strike-in-nimroz/articleshow/136573639.cms"
      },
      {
       "name": "RT",
       "region": "russia",
       "country": "RU",
-      "url": "https://rt-english.com/news/649766-rt-hezbollah-protests-lebanon/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+      "url": "https://rt-english.com/india/649814-pakistan-afghanistan-airstrikes/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+     }
+    ],
+    "full_analysis_url": "https://bbnss.github.io/parallax/archive/full/4697.json",
+    "languages": [
+     "en",
+     "it",
+     "es",
+     "de",
+     "fr"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-08-channel-12-trump-si-e-rifiutato-di-rispondere-ad-una-telefon",
+   "url": "https://bbnss.github.io/parallax/#/s/2026-12-08-channel-12-trump-si-e-rifiutato-di-rispondere-ad-una-telefon",
+   "title": "Donald Trump reportedly declined to take a phone call from Israeli Prime Minister Benjamin Netanyahu.",
+   "content_text": "President Donald Trump reportedly declined a phone call from Israeli Prime Minister Benjamin Netanyahu regarding a request for military strikes against Iran. Western outlets frame the event as a strategic clarification of U.S. policy and a firm setting of boundaries regarding Iranian conflict. Conversely, Russian reporting emphasizes the timing of the request during a period of Israeli political transition, framing the refusal as a direct rejection of Netanyahu's specific demands for military action.",
+   "summary": "President Donald Trump reportedly declined a phone call from Israeli Prime Minister Benjamin Netanyahu regarding a request for military strikes against Iran. Western outlets frame the event as a strategic clarification of U.S. policy and a firm setting of boundaries regarding Iranian conflict. Conversely, Russian reporting emphasizes the timing of the request during a period of Israeli political transition, framing the refusal as a direct rejection of Netanyahu's specific demands for military action.",
+   "date_published": "2026-12-09T03:07:10+00:00",
+   "tags": [
+    "russia",
+    "western",
+    "tier-C"
+   ],
+   "_parallax": {
+    "cluster_id": 4712,
+    "event_date": "2026-12-08",
+    "tier": "C",
+    "tier_label": "Partial coverage",
+    "regions": [
+     "russia",
+     "western"
+    ],
+    "article_count": 3,
+    "source_count": 2,
+    "sources": [
+     {
+      "name": "ANSA Mondo",
+      "region": "western",
+      "country": "IT",
+      "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/07/channel-12-trump-si-e-rifiutato-di-rispondere-ad-una-telefonata-di-netanyahu_fffdd67a-00bb-45f7-b092-a861ea3e3ac6.html"
+     },
+     {
+      "name": "RT",
+      "region": "russia",
+      "country": "RU",
+      "url": "https://rt-english.com/news/649805-trump-netanyahu-phone-call-iran/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+     }
+    ],
+    "full_analysis_url": "https://bbnss.github.io/parallax/archive/full/4712.json",
+    "languages": [
+     "en",
+     "it",
+     "es",
+     "de",
+     "fr"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-08-far-right-takes-power-in-german-state-for-first-time-since-w",
+   "url": "https://bbnss.github.io/parallax/#/s/2026-12-08-far-right-takes-power-in-german-state-for-first-time-since-w",
+   "title": "The AfD party forms the first far-right state government in Germany since World War II.",
+   "content_text": "On December 8, 2026, Ulrich Siegmund of the Alternative for Germany (AfD) was elected Minister-President of Saxony-Anhalt, marking the first far-right state government in Germany since World War II. Western outlets frame this as a threat to European democratic norms and a breakdown of the \"firewall\" against extremism. Conversely, Russian sources emphasize the event as a victory over established political barriers and a sign of internal German fracture.",
+   "summary": "On December 8, 2026, Ulrich Siegmund of the Alternative for Germany (AfD) was elected Minister-President of Saxony-Anhalt, marking the first far-right state government in Germany since World War II. Western outlets frame this as a threat to European democratic norms and a breakdown of the \"firewall\" against extremism. Conversely, Russian sources emphasize the event as a victory over established political barriers and a sign of internal German fracture.",
+   "date_published": "2026-12-09T03:05:34+00:00",
+   "tags": [
+    "eastern",
+    "russia",
+    "western",
+    "tier-A"
+   ],
+   "_parallax": {
+    "cluster_id": 4706,
+    "event_date": "2026-12-08",
+    "tier": "A",
+    "tier_label": "Confirmed globally",
+    "regions": [
+     "eastern",
+     "russia",
+     "western"
+    ],
+    "article_count": 14,
+    "source_count": 9,
+    "sources": [
+     {
+      "name": "BBC World",
+      "region": "western",
+      "country": "UK",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "France 24",
+      "region": "western",
+      "country": "FR",
+      "url": "https://www.france24.com/en/tv-shows/a-propos/20261208-a-test-of-the-health-and-of-the-resilience-of-german-democracy"
+     },
+     {
+      "name": "NPR World",
+      "region": "western",
+      "country": "US",
+      "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party"
+     },
+     {
+      "name": "Il Post",
+      "region": "western",
+      "country": "IT",
+      "url": "https://www.ilpost.it/2026/12/08/afd-voto-sassonia-anhalt-ulrich-siegmund/"
+     },
+     {
+      "name": "ANSA Mondo",
+      "region": "western",
+      "country": "IT",
+      "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/08/siegmund-presidente-della-sassonia-anhalt-il-primo-dellultradestra-dal-dopoguerra_3a6ae48d-1eaf-451c-811c-038273632965.html"
+     },
+     {
+      "name": "Channel News Asia",
+      "region": "eastern",
+      "country": "SG",
+      "url": "https://www.channelnewsasia.com/world/germany-far-right-party-afd-wins-saxony-anhalt-election-6636886"
+     },
+     {
+      "name": "TASS",
+      "region": "russia",
+      "country": "RU",
+      "url": "https://tass.com/world/2231505"
+     },
+     {
+      "name": "RT",
+      "region": "russia",
+      "country": "RU",
+      "url": "https://rt-english.com/news/649826-germany-afd-history-democracy/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
      },
      {
       "name": "Euronews",
       "region": "western",
       "country": "EU",
-      "url": "https://www.euronews.com/2026/12/07/hezbollah-supporters-block-beirut-roads-for-sixth-consecutive-day-amid-rising-tensions"
+      "url": "https://www.euronews.com/video/2026/12/08/moment-afds-siegmund-is-elected-and-sworn-in-as-german-state-premier"
      }
     ],
-    "full_analysis_url": "https://bbnss.github.io/parallax/archive/full/4681.json",
+    "full_analysis_url": "https://bbnss.github.io/parallax/archive/full/4706.json",
+    "languages": [
+     "en",
+     "it",
+     "es",
+     "de",
+     "fr"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-08-chaotic-hezbollah-protests-in-beirut-another-lebanese-civil",
+   "url": "https://bbnss.github.io/parallax/#/s/2026-12-08-chaotic-hezbollah-protests-in-beirut-another-lebanese-civil",
+   "title": "Protests and clashes erupt in Beirut between Hezbollah supporters and security forces over explosives case.",
+   "content_text": "Hezbollah supporters and Lebanese security forces engaged in violent clashes in Beirut after the government referred a case involving seized explosives to the Judicial Council. While both Western and Russian outlets report the physical reality of the clashes and the use of tear gas, they differ in their framing of the consequences. Western media emphasizes the risk of civil war and the erosion of state sovereignty, while Russian reporting focuses on the immediate logistical friction and local security responses.",
+   "summary": "Hezbollah supporters and Lebanese security forces engaged in violent clashes in Beirut after the government referred a case involving seized explosives to the Judicial Council. While both Western and Russian outlets report the physical reality of the clashes and the use of tear gas, they differ in their framing of the consequences. Western media emphasizes the risk of civil war and the erosion of state sovereignty, while Russian reporting focuses on the immediate logistical friction and local security responses.",
+   "date_published": "2026-12-09T03:03:31+00:00",
+   "tags": [
+    "russia",
+    "western",
+    "tier-C"
+   ],
+   "_parallax": {
+    "cluster_id": 4702,
+    "event_date": "2026-12-08",
+    "tier": "C",
+    "tier_label": "Partial coverage",
+    "regions": [
+     "russia",
+     "western"
+    ],
+    "article_count": 6,
+    "source_count": 5,
+    "sources": [
+     {
+      "name": "DW News",
+      "region": "western",
+      "country": "DE",
+      "url": "https://www.dw.com/en/chaotic-hezbollah-protests-in-beirut-another-lebanese-civil-war/a-80170157?maca=en-rss-en-world-4025-xml-mrss"
+     },
+     {
+      "name": "France 24",
+      "region": "western",
+      "country": "FR",
+      "url": "https://www.france24.com/en/middle-east/20261208-live-hezbollah-supporters-clash-with-police-in-beirut-over-explosives-case"
+     },
+     {
+      "name": "ANSA Mondo",
+      "region": "western",
+      "country": "IT",
+      "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/08/violenti-scontri-tra-sostenitori-hezbollah-e-esercito-nel-cuore-di-beirut_47190754-5d10-46a5-8de3-80cc3907bdab.html"
+     },
+     {
+      "name": "RT",
+      "region": "russia",
+      "country": "RU",
+      "url": "https://rt-english.com/news/649802-beirut-hezbollah-protests-clashes/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+     },
+     {
+      "name": "Euronews",
+      "region": "western",
+      "country": "EU",
+      "url": "https://www.euronews.com/video/2026/12/08/supporters-of-hezbollah-throw-fireworks-at-police-during-demonstrations-in-beirut"
+     }
+    ],
+    "full_analysis_url": "https://bbnss.github.io/parallax/archive/full/4702.json",
+    "languages": [
+     "en",
+     "it",
+     "es",
+     "de",
+     "fr"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-07-fighter-jet-downed-near-hormuz-was-friendly-fire-incident-us",
+   "url": "https://bbnss.github.io/parallax/#/s/2026-12-07-fighter-jet-downed-near-hormuz-was-friendly-fire-incident-us",
+   "title": "United States military confirms an F-16 jet was downed by friendly fire near the Strait of Hormuz.",
+   "content_text": "On December 4, 2026, a U.S. Air Force F-16 jet was downed near the Strait of Hormuz, and the pilot was successfully rescued. While all outlets confirmed the crash and the pilot's safety, coverage differs on the cause and context. Western media frames the incident as a domestic \"friendly fire\" procedural error, whereas Middle Eastern outlets emphasize the \"hostile environment\" and regional threats from Iran as the primary drivers of the situation.",
+   "summary": "On December 4, 2026, a U.S. Air Force F-16 jet was downed near the Strait of Hormuz, and the pilot was successfully rescued. While all outlets confirmed the crash and the pilot's safety, coverage differs on the cause and context. Western media frames the incident as a domestic \"friendly fire\" procedural error, whereas Middle Eastern outlets emphasize the \"hostile environment\" and regional threats from Iran as the primary drivers of the situation.",
+   "date_published": "2026-12-07T02:50:55+00:00",
+   "tags": [
+    "eastern",
+    "middle_east",
+    "russia",
+    "western",
+    "tier-A"
+   ],
+   "_parallax": {
+    "cluster_id": 4654,
+    "event_date": "2026-12-07",
+    "tier": "A",
+    "tier_label": "Confirmed globally",
+    "regions": [
+     "eastern",
+     "middle_east",
+     "russia",
+     "western"
+    ],
+    "article_count": 9,
+    "source_count": 8,
+    "sources": [
+     {
+      "name": "BBC World",
+      "region": "western",
+      "country": "UK",
+      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "ANSA Mondo",
+      "region": "western",
+      "country": "IT",
+      "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/06/usa-f-16-precipitato-a-hormuz-e-stato-colpito-da-fuoco-amico_75ba91c0-b45e-4731-bf03-dec161c1555a.html"
+     },
+     {
+      "name": "CGTN",
+      "region": "eastern",
+      "country": "CN",
+      "url": "https://news.cgtn.com/news/2026-12-05/news-1SCRkbCniAU/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
+     },
+     {
+      "name": "Times of India",
+      "region": "eastern",
+      "country": "IN",
+      "url": "https://timesofindia.indiatimes.com/world/us/incorrect-targeting-us-says-f-16-jet-went-down-near-hormuz-after-being-hit-by-another-american-aircraft/articleshow/136509233.cms"
+     },
+     {
+      "name": "Channel News Asia",
+      "region": "eastern",
+      "country": "SG",
+      "url": "https://www.channelnewsasia.com/world/american-f16-jet-brought-down-strait-hormuz-6608216"
+     },
+     {
+      "name": "Al Jazeera",
+      "region": "middle_east",
+      "country": "QA",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss"
+     },
+     {
+      "name": "Middle East Eye",
+      "region": "middle_east",
+      "country": "UK",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/f-16-jet-went-down-after-incorrect-targeting-friendly-aircraft-us"
+     },
+     {
+      "name": "TASS",
+      "region": "russia",
+      "country": "RU",
+      "url": "https://tass.com/world/2230479"
+     }
+    ],
+    "full_analysis_url": "https://bbnss.github.io/parallax/archive/full/4654.json",
     "languages": [
      "en",
      "it",
